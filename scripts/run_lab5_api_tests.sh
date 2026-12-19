@@ -36,4 +36,4 @@ if [ "$ready" -ne 1 ]; then
 fi
 
 echo "lab5 API ready (pid=$api_pid); running contract tests"
-python -m pytest -q lab5/tests/test_api.py
+python -m pytest -o addopts= -q lab5/tests/test_api.py

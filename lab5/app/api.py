@@ -4,6 +4,8 @@
 接口行为以 openapi.json 为唯一规格；本文件按规格实现。
 需要靠你写的断言发现（不告诉你是哪个）。
 """
+from decimal import Decimal, ROUND_HALF_UP
+
 from flask import Flask, jsonify, request
 
 app = Flask(__name__)
@@ -55,8 +57,11 @@ def create_order():
         return jsonify({"code": "E_NO_STOCK", "message": "insufficient stock"}), 409
     p["stock"] -= qty
     NEXT_ID[0] += 1
+    # BUG-01 (lab9 CI copy): the contract requires decimal ROUND_HALF_UP to cents.
+    # Python's binary round() is half-even, so 0.125 became 0.12 instead of 0.13.
+    amount = (Decimal(str(p["price"])) * qty).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
     order = {"order_id": NEXT_ID[0], "product_id": pid, "quantity": qty,
-             "amount": round(p["price"] * qty, 2), "state": "created"}
+             "amount": float(amount), "state": "created"}
     ORDERS[order["order_id"]] = order
     return jsonify(order), 200
 

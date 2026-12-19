@@ -22,7 +22,20 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Install unit-test dependencies (parallel experiment, no cache)
+      # Pip's download cache only; key = OS + CPU architecture + pinned Python
+      # minor + SHA-256 of this shard's exact top-level requirements file.
+      - name: Restore pip cache for unit-test dependencies
+        id: pip-cache
+        uses: actions/cache@v6
+        with:
+          path: ~/.cache/pip
+          key: ${{ runner.os }}-${{ runner.arch }}-pip-py3.12-unit-${{ hashFiles('requirements-unit.txt') }}
+          restore-keys: ${{ runner.os }}-${{ runner.arch }}-pip-py3.12-unit-
+
+      - name: Report unit pip cache result
+        run: echo "unit pip cache-hit=${{ steps.pip-cache.outputs.cache-hit }}"
+
+      - name: Install unit-test dependencies (parallel + pip cache)
         run: |
           python -m pip install --disable-pip-version-check -r requirements-unit.txt
 
@@ -42,7 +55,19 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Install API-test dependencies (parallel experiment, no cache)
+      # Separate key namespace: this shard installs a different dependency set.
+      - name: Restore pip cache for API-test dependencies
+        id: pip-cache
+        uses: actions/cache@v6
+        with:
+          path: ~/.cache/pip
+          key: ${{ runner.os }}-${{ runner.arch }}-pip-py3.12-api-${{ hashFiles('requirements-api.txt') }}
+          restore-keys: ${{ runner.os }}-${{ runner.arch }}-pip-py3.12-api-
+
+      - name: Report API pip cache result
+        run: echo "api pip cache-hit=${{ steps.pip-cache.outputs.cache-hit }}"
+
+      - name: Install API-test dependencies (parallel + pip cache)
         run: |
           python -m pip install --disable-pip-version-check -r requirements-api.txt
 

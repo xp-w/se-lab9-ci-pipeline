@@ -1,0 +1,246 @@
+﻿2026-12-19T07:04:29.8916080Z Current runner version: '2.338.2'
+2026-12-19T07:04:29.8935198Z ##[group]Runner Image Provisioner
+2026-12-19T07:04:29.8935881Z Hosted Compute Agent
+2026-12-19T07:04:29.8936347Z Version: 20261207.648
+2026-12-19T07:04:29.8936824Z Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+2026-12-19T07:04:29.8937354Z Build Date: 2026-12-07T12:11:09Z
+2026-12-19T07:04:29.8937875Z Worker ID: {013ed9e7-a53c-4cae-8d9b-25661058ceca}
+2026-12-19T07:04:29.8938381Z Region: us-west-2
+2026-12-19T07:04:29.8938789Z Cloud: AWS
+2026-12-19T07:04:29.8939167Z ##[endgroup]
+2026-12-19T07:04:29.8940113Z ##[group]Operating System
+2026-12-19T07:04:29.8940571Z Ubuntu
+2026-12-19T07:04:29.8940955Z 26.04.1
+2026-12-19T07:04:29.8941321Z LTS
+2026-12-19T07:04:29.8941695Z ##[endgroup]
+2026-12-19T07:04:29.8942104Z ##[group]Runner Image
+2026-12-19T07:04:29.8942560Z Image: ubuntu-26.04
+2026-12-19T07:04:29.8942962Z Version: 20261214.36.1
+2026-12-19T07:04:29.8943872Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261214.36/images/ubuntu/Ubuntu2604-Readme.md
+2026-12-19T07:04:29.8945382Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261214.36
+2026-12-19T07:04:29.8946175Z ##[endgroup]
+2026-12-19T07:04:29.8946947Z ##[group]GITHUB_TOKEN Permissions
+2026-12-19T07:04:29.8948549Z Contents: read
+2026-12-19T07:04:29.8948954Z Metadata: read
+2026-12-19T07:04:29.8949591Z ##[endgroup]
+2026-12-19T07:04:29.8951244Z Secret source: Actions
+2026-12-19T07:04:29.8951900Z Cache mode: write
+2026-12-19T07:04:29.8952381Z Prepare workflow directory
+2026-12-19T07:04:29.9182549Z Prepare all required actions
+2026-12-19T07:04:29.9234984Z Getting action download info
+2026-12-19T07:04:30.3169993Z Download action repository 'actions/checkout@v7' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+2026-12-19T07:04:31.5817613Z Download action repository 'actions/setup-python@v7' (SHA:6d4fd22b20465ccc0f7354476588e8df7c9ca0e0)
+2026-12-19T07:04:31.8643822Z Complete job name: api-contract
+2026-12-19T07:04:31.9386137Z ##[group]Run actions/checkout@v7
+2026-12-19T07:04:31.9387343Z with:
+2026-12-19T07:04:31.9388154Z   repository: xp-w/se-lab9-ci-pipeline
+2026-12-19T07:04:31.9395527Z   token: ***
+2026-12-19T07:04:31.9396297Z   ssh-strict: true
+2026-12-19T07:04:31.9397138Z   ssh-user: git
+2026-12-19T07:04:31.9397970Z   persist-credentials: true
+2026-12-19T07:04:31.9398846Z   clean: true
+2026-12-19T07:04:31.9399651Z   sparse-checkout-cone-mode: true
+2026-12-19T07:04:31.9400580Z   fetch-depth: 1
+2026-12-19T07:04:31.9401344Z   fetch-tags: false
+2026-12-19T07:04:31.9402187Z   show-progress: true
+2026-12-19T07:04:31.9403025Z   lfs: false
+2026-12-19T07:04:31.9403782Z   submodules: false
+2026-12-19T07:04:31.9404738Z   set-safe-directory: true
+2026-12-19T07:04:31.9405663Z   allow-unsafe-pr-checkout: false
+2026-12-19T07:04:31.9406837Z ##[endgroup]
+2026-12-19T07:04:32.0228541Z Syncing repository: xp-w/se-lab9-ci-pipeline
+2026-12-19T07:04:32.0231136Z ##[group]Getting Git version info
+2026-12-19T07:04:32.0232905Z Working directory is '/home/runner/work/se-lab9-ci-pipeline/se-lab9-ci-pipeline'
+2026-12-19T07:04:32.0235709Z [command]/usr/bin/git version
+2026-12-19T07:04:32.0236704Z git version 2.56.1
+2026-12-19T07:04:32.0239830Z ##[endgroup]
+2026-12-19T07:04:32.0245971Z Temporarily overriding HOME='/home/runner/work/_temp/ee4962fe-4ac0-4211-bab2-bacfe5ceebc5' before making global git config changes
+2026-12-19T07:04:32.0248355Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-19T07:04:32.0250475Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/se-lab9-ci-pipeline/se-lab9-ci-pipeline
+2026-12-19T07:04:32.0757085Z Deleting the contents of '/home/runner/work/se-lab9-ci-pipeline/se-lab9-ci-pipeline'
+2026-12-19T07:04:32.0760416Z ##[group]Determining repository object format
+2026-12-19T07:04:32.0762664Z ##[endgroup]
+2026-12-19T07:04:32.0764748Z ##[group]Initializing the repository
+2026-12-19T07:04:32.0766669Z [command]/usr/bin/git init /home/runner/work/se-lab9-ci-pipeline/se-lab9-ci-pipeline
+2026-12-19T07:04:32.1304733Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-19T07:04:32.1306883Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-19T07:04:32.1308803Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-19T07:04:32.1310113Z hint: call:
+2026-12-19T07:04:32.1310863Z hint:
+2026-12-19T07:04:32.1311833Z hint: 	git config --global init.defaultBranch <name>
+2026-12-19T07:04:32.1312931Z hint:
+2026-12-19T07:04:32.1314072Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-19T07:04:32.1315866Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-19T07:04:32.1317255Z hint:
+2026-12-19T07:04:32.1318024Z hint: 	git branch -m <name>
+2026-12-19T07:04:32.1318901Z hint:
+2026-12-19T07:04:32.1319997Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-19T07:04:32.1342051Z Initialized empty Git repository in /home/runner/work/se-lab9-ci-pipeline/se-lab9-ci-pipeline/.git/
+2026-12-19T07:04:32.1351460Z [command]/usr/bin/git remote add origin https://github.com/xp-w/se-lab9-ci-pipeline
+2026-12-19T07:04:32.1431484Z ##[endgroup]
+2026-12-19T07:04:32.1433390Z ##[group]Disabling automatic garbage collection
+2026-12-19T07:04:32.1435265Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-19T07:04:32.1459900Z ##[endgroup]
+2026-12-19T07:04:32.1461557Z ##[group]Setting up auth
+2026-12-19T07:04:32.1462840Z Removing SSH command configuration
+2026-12-19T07:04:32.1464878Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-19T07:04:32.1488991Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-19T07:04:32.4602954Z Removing HTTP extra header
+2026-12-19T07:04:32.4608946Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-19T07:04:32.4631921Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-19T07:04:32.4809811Z Removing includeIf entries pointing to credentials config files
+2026-12-19T07:04:32.4814746Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-19T07:04:32.4837973Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-19T07:04:32.5019724Z [command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-d5bfcb1c-6579-498f-bdd3-715e3e9bf82d.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-19T07:04:32.5046671Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/se-lab9-ci-pipeline/se-lab9-ci-pipeline/.git.path /home/runner/work/_temp/git-credentials-d5bfcb1c-6579-498f-bdd3-715e3e9bf82d.config
+2026-12-19T07:04:32.5066535Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/se-lab9-ci-pipeline/se-lab9-ci-pipeline/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-d5bfcb1c-6579-498f-bdd3-715e3e9bf82d.config
+2026-12-19T07:04:32.5096092Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-d5bfcb1c-6579-498f-bdd3-715e3e9bf82d.config
+2026-12-19T07:04:32.5115760Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-d5bfcb1c-6579-498f-bdd3-715e3e9bf82d.config
+2026-12-19T07:04:32.5134002Z ##[endgroup]
+2026-12-19T07:04:32.5138561Z ##[group]Fetching the repository
+2026-12-19T07:04:32.5139728Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +cabe01d0d72d8459cd73d9315a7433a974f51da7:refs/remotes/origin/perf/parallel-nocache
+2026-12-19T07:04:32.9316847Z From https://github.com/xp-w/se-lab9-ci-pipeline
+2026-12-19T07:04:32.9317763Z  * [new ref]         cabe01d0d72d8459cd73d9315a7433a974f51da7 -> origin/perf/parallel-nocache
+2026-12-19T07:04:32.9325005Z [command]/usr/bin/git branch --list --remote origin/perf/parallel-nocache
+2026-12-19T07:04:32.9344210Z   origin/perf/parallel-nocache
+2026-12-19T07:04:32.9349979Z [command]/usr/bin/git rev-parse refs/remotes/origin/perf/parallel-nocache
+2026-12-19T07:04:32.9366949Z cabe01d0d72d8459cd73d9315a7433a974f51da7
+2026-12-19T07:04:32.9368643Z ##[endgroup]
+2026-12-19T07:04:32.9369142Z ##[group]Determining the checkout info
+2026-12-19T07:04:32.9369657Z ##[endgroup]
+2026-12-19T07:04:32.9371882Z [command]/usr/bin/git sparse-checkout disable
+2026-12-19T07:04:32.9430011Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-19T07:04:32.9450509Z ##[group]Checking out the ref
+2026-12-19T07:04:32.9453076Z [command]/usr/bin/git checkout --progress --force -B perf/parallel-nocache refs/remotes/origin/perf/parallel-nocache
+2026-12-19T07:04:32.9543623Z Switched to a new branch 'perf/parallel-nocache'
+2026-12-19T07:04:32.9554502Z branch 'perf/parallel-nocache' set up to track 'origin/perf/parallel-nocache'.
+2026-12-19T07:04:32.9557405Z ##[endgroup]
+2026-12-19T07:04:32.9608141Z [command]/usr/bin/git log -1 --format=%H
+2026-12-19T07:04:32.9625813Z cabe01d0d72d8459cd73d9315a7433a974f51da7
+2026-12-19T07:04:32.9868006Z ##[group]Run actions/setup-python@v7
+2026-12-19T07:04:32.9868317Z with:
+2026-12-19T07:04:32.9868640Z   python-version: 3.12
+2026-12-19T07:04:32.9868909Z   check-latest: false
+2026-12-19T07:04:32.9870891Z   token: ***
+2026-12-19T07:04:32.9871242Z   mirror: https://raw.githubusercontent.com/actions/python-versions/main
+2026-12-19T07:04:32.9871630Z   update-environment: true
+2026-12-19T07:04:32.9871964Z   allow-prereleases: false
+2026-12-19T07:04:32.9872238Z   freethreaded: false
+2026-12-19T07:04:32.9872605Z ##[endgroup]
+2026-12-19T07:04:33.0756579Z ##[group]Installed versions
+2026-12-19T07:04:33.4334041Z Successfully set up CPython (3.12.16)
+2026-12-19T07:04:33.4334928Z ##[endgroup]
+2026-12-19T07:04:33.4468768Z ##[group]Run python -m pip install --disable-pip-version-check -r requirements-api.txt
+2026-12-19T07:04:33.4469816Z [36;1mpython -m pip install --disable-pip-version-check -r requirements-api.txt[0m
+2026-12-19T07:04:34.0301160Z shell: /usr/bin/bash -e {0}
+2026-12-19T07:04:34.0301507Z env:
+2026-12-19T07:04:34.0301807Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-19T07:04:34.0302250Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+2026-12-19T07:04:34.0302635Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-19T07:04:34.0302972Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-19T07:04:34.0303335Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-19T07:04:34.0303681Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+2026-12-19T07:04:34.0304035Z ##[endgroup]
+2026-12-19T07:04:38.4169291Z Collecting pytest==9.2.0 (from -r requirements-api.txt (line 1))
+2026-12-19T07:04:38.4532924Z   Downloading pytest-9.2.0-py3-none-any.whl.metadata (7.9 kB)
+2026-12-19T07:04:38.4716465Z Collecting Flask==3.1.3 (from -r requirements-api.txt (line 2))
+2026-12-19T07:04:38.4811696Z   Downloading flask-3.1.3-py3-none-any.whl.metadata (3.2 kB)
+2026-12-19T07:04:38.5017012Z Collecting requests==2.34.2 (from -r requirements-api.txt (line 3))
+2026-12-19T07:04:38.5111635Z   Downloading requests-2.34.2-py3-none-any.whl.metadata (4.8 kB)
+2026-12-19T07:04:38.5252455Z Collecting iniconfig>=2 (from pytest==9.2.0->-r requirements-api.txt (line 1))
+2026-12-19T07:04:38.5340407Z   Downloading iniconfig-2.3.1-py3-none-any.whl.metadata (2.8 kB)
+2026-12-19T07:04:38.5501923Z Collecting packaging>=24 (from pytest==9.2.0->-r requirements-api.txt (line 1))
+2026-12-19T07:04:38.5600199Z   Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+2026-12-19T07:04:38.5749171Z Collecting pluggy<2,>=1.6 (from pytest==9.2.0->-r requirements-api.txt (line 1))
+2026-12-19T07:04:38.5832627Z   Downloading pluggy-1.7.0-py3-none-any.whl.metadata (5.0 kB)
+2026-12-19T07:04:38.6015187Z Collecting pygments>=2.15 (from pytest==9.2.0->-r requirements-api.txt (line 1))
+2026-12-19T07:04:38.6126732Z   Downloading pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+2026-12-19T07:04:38.6276039Z Collecting blinker>=1.9.0 (from Flask==3.1.3->-r requirements-api.txt (line 2))
+2026-12-19T07:04:38.6361007Z   Downloading blinker-1.9.0-py3-none-any.whl.metadata (1.6 kB)
+2026-12-19T07:04:38.6524894Z Collecting click>=8.1.3 (from Flask==3.1.3->-r requirements-api.txt (line 2))
+2026-12-19T07:04:38.6662775Z   Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+2026-12-19T07:04:38.6807427Z Collecting itsdangerous>=2.2.0 (from Flask==3.1.3->-r requirements-api.txt (line 2))
+2026-12-19T07:04:38.6898673Z   Downloading itsdangerous-2.2.0-py3-none-any.whl.metadata (1.9 kB)
+2026-12-19T07:04:38.7052068Z Collecting jinja2>=3.1.2 (from Flask==3.1.3->-r requirements-api.txt (line 2))
+2026-12-19T07:04:38.7142340Z   Downloading jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+2026-12-19T07:04:38.7730030Z Collecting markupsafe>=2.1.1 (from Flask==3.1.3->-r requirements-api.txt (line 2))
+2026-12-19T07:04:38.7844806Z   Downloading markupsafe-3.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.7 kB)
+2026-12-19T07:04:38.8025401Z Collecting werkzeug>=3.1.0 (from Flask==3.1.3->-r requirements-api.txt (line 2))
+2026-12-19T07:04:38.8118402Z   Downloading werkzeug-3.1.9-py3-none-any.whl.metadata (4.1 kB)
+2026-12-19T07:04:38.8995925Z Collecting charset_normalizer<4,>=2 (from requests==2.34.2->-r requirements-api.txt (line 3))
+2026-12-19T07:04:38.9090527Z   Downloading charset_normalizer-3.5.3-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (43 kB)
+2026-12-19T07:04:38.9339783Z Collecting idna<4,>=2.5 (from requests==2.34.2->-r requirements-api.txt (line 3))
+2026-12-19T07:04:38.9441216Z   Downloading idna-3.22-py3-none-any.whl.metadata (7.2 kB)
+2026-12-19T07:04:38.9640291Z Collecting urllib3<3,>=1.26 (from requests==2.34.2->-r requirements-api.txt (line 3))
+2026-12-19T07:04:38.9726693Z   Downloading urllib3-2.8.1-py3-none-any.whl.metadata (6.9 kB)
+2026-12-19T07:04:38.9907318Z Collecting certifi>=2023.5.7 (from requests==2.34.2->-r requirements-api.txt (line 3))
+2026-12-19T07:04:38.9988864Z   Downloading certifi-2026.11.20-py3-none-any.whl.metadata (2.5 kB)
+2026-12-19T07:04:39.0123444Z Downloading pytest-9.2.0-py3-none-any.whl (411 kB)
+2026-12-19T07:04:39.0426794Z Downloading flask-3.1.3-py3-none-any.whl (103 kB)
+2026-12-19T07:04:39.0530267Z Downloading requests-2.34.2-py3-none-any.whl (73 kB)
+2026-12-19T07:04:39.0636060Z Downloading charset_normalizer-3.5.3-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (257 kB)
+2026-12-19T07:04:39.0765963Z Downloading idna-3.22-py3-none-any.whl (70 kB)
+2026-12-19T07:04:39.0860982Z Downloading pluggy-1.7.0-py3-none-any.whl (27 kB)
+2026-12-19T07:04:39.0952288Z Downloading urllib3-2.8.1-py3-none-any.whl (137 kB)
+2026-12-19T07:04:39.1062819Z Downloading blinker-1.9.0-py3-none-any.whl (8.5 kB)
+2026-12-19T07:04:39.1156581Z Downloading certifi-2026.11.20-py3-none-any.whl (127 kB)
+2026-12-19T07:04:39.1263319Z Downloading click-8.5.1-py3-none-any.whl (126 kB)
+2026-12-19T07:04:39.1360638Z Downloading iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+2026-12-19T07:04:39.1452108Z Downloading itsdangerous-2.2.0-py3-none-any.whl (16 kB)
+2026-12-19T07:04:39.1542716Z Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+2026-12-19T07:04:39.1642601Z Downloading markupsafe-3.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (22 kB)
+2026-12-19T07:04:39.1736162Z Downloading packaging-26.4-py3-none-any.whl (140 kB)
+2026-12-19T07:04:39.1835168Z Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+2026-12-19T07:04:39.2376588Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 97.5 MB/s  0:00:00
+2026-12-19T07:04:39.2460540Z Downloading werkzeug-3.1.9-py3-none-any.whl (228 kB)
+2026-12-19T07:04:39.6076996Z Installing collected packages: urllib3, pygments, pluggy, packaging, markupsafe, itsdangerous, iniconfig, idna, click, charset_normalizer, certifi, blinker, werkzeug, requests, pytest, jinja2, Flask
+2026-12-19T07:04:40.6949810Z 
+2026-12-19T07:04:40.6963976Z Successfully installed Flask-3.1.3 blinker-1.9.0 certifi-2026.11.20 charset_normalizer-3.5.3 click-8.5.1 idna-3.22 iniconfig-2.3.1 itsdangerous-2.2.0 jinja2-3.1.6 markupsafe-3.0.4 packaging-26.4 pluggy-1.7.0 pygments-2.21.0 pytest-9.2.0 requests-2.34.2 urllib3-2.8.1 werkzeug-3.1.9
+2026-12-19T07:04:40.7590371Z ##[group]Run bash scripts/run_lab5_api_tests.sh
+2026-12-19T07:04:40.7590736Z [36;1mbash scripts/run_lab5_api_tests.sh[0m
+2026-12-19T07:04:40.7619992Z shell: /usr/bin/bash -e {0}
+2026-12-19T07:04:40.7620382Z env:
+2026-12-19T07:04:40.7620669Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-19T07:04:40.7621067Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+2026-12-19T07:04:40.7621501Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-19T07:04:40.7621854Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-19T07:04:40.7622202Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-19T07:04:40.7622553Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+2026-12-19T07:04:40.7622892Z ##[endgroup]
+2026-12-19T07:04:41.2956004Z lab5 API ready (pid=2329); running contract tests
+2026-12-19T07:04:42.1377169Z .....................                                                    [100%]
+2026-12-19T07:04:42.1378361Z 21 passed in 0.21s
+2026-12-19T07:04:42.1775254Z Post job cleanup.
+2026-12-19T07:04:42.2805212Z Post job cleanup.
+2026-12-19T07:04:42.3517723Z [command]/usr/bin/git version
+2026-12-19T07:04:42.3553652Z git version 2.56.1
+2026-12-19T07:04:42.3583074Z Temporarily overriding HOME='/home/runner/work/_temp/3328c7be-07c7-44dc-a35b-c1a0946efcbf' before making global git config changes
+2026-12-19T07:04:42.3583791Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-19T07:04:42.3588088Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/se-lab9-ci-pipeline/se-lab9-ci-pipeline
+2026-12-19T07:04:42.3614055Z Removing SSH command configuration
+2026-12-19T07:04:42.3618867Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-19T07:04:42.3645433Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-19T07:04:42.3851478Z Removing HTTP extra header
+2026-12-19T07:04:42.3855995Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-19T07:04:42.3891693Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-19T07:04:42.4088453Z Removing includeIf entries pointing to credentials config files
+2026-12-19T07:04:42.4093953Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-19T07:04:42.4113882Z includeif.gitdir:/home/runner/work/se-lab9-ci-pipeline/se-lab9-ci-pipeline/.git.path
+2026-12-19T07:04:42.4115133Z includeif.gitdir:/home/runner/work/se-lab9-ci-pipeline/se-lab9-ci-pipeline/.git/worktrees/*.path
+2026-12-19T07:04:42.4115984Z includeif.gitdir:/github/workspace/.git.path
+2026-12-19T07:04:42.4116673Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+2026-12-19T07:04:42.4122666Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/se-lab9-ci-pipeline/se-lab9-ci-pipeline/.git.path
+2026-12-19T07:04:42.4147294Z /home/runner/work/_temp/git-credentials-d5bfcb1c-6579-498f-bdd3-715e3e9bf82d.config
+2026-12-19T07:04:42.4150223Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/se-lab9-ci-pipeline/se-lab9-ci-pipeline/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-d5bfcb1c\-6579\-498f\-bdd3\-715e3e9bf82d\.config
+2026-12-19T07:04:42.4176712Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/se-lab9-ci-pipeline/se-lab9-ci-pipeline/.git/worktrees/*.path
+2026-12-19T07:04:42.4195846Z /home/runner/work/_temp/git-credentials-d5bfcb1c-6579-498f-bdd3-715e3e9bf82d.config
+2026-12-19T07:04:42.4202249Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/se-lab9-ci-pipeline/se-lab9-ci-pipeline/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-d5bfcb1c\-6579\-498f\-bdd3\-715e3e9bf82d\.config
+2026-12-19T07:04:42.4223954Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+2026-12-19T07:04:42.4240126Z /github/runner_temp/git-credentials-d5bfcb1c-6579-498f-bdd3-715e3e9bf82d.config
+2026-12-19T07:04:42.4244331Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-d5bfcb1c\-6579\-498f\-bdd3\-715e3e9bf82d\.config
+2026-12-19T07:04:42.4265963Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+2026-12-19T07:04:42.4282766Z /github/runner_temp/git-credentials-d5bfcb1c-6579-498f-bdd3-715e3e9bf82d.config
+2026-12-19T07:04:42.4288240Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-d5bfcb1c\-6579\-498f\-bdd3\-715e3e9bf82d\.config
+2026-12-19T07:04:42.4310967Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-19T07:04:42.4489962Z Removing credentials config '/home/runner/work/_temp/git-credentials-d5bfcb1c-6579-498f-bdd3-715e3e9bf82d.config'
+2026-12-19T07:04:42.4597879Z Cleaning up orphan processes

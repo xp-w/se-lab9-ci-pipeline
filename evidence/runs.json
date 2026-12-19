@@ -1,0 +1,3945 @@
+[
+  {
+    "id": 50457385806,
+    "run_number": 1,
+    "name": "lab9-ci",
+    "display_title": "ci: add serial uncached pipeline covering lab1-lab5",
+    "event": "push",
+    "head_branch": "fix/lab5-rounding",
+    "head_sha": "c956736ba0303b4a2f9882b0ec9c3a62905a6fa4",
+    "status": "completed",
+    "conclusion": "failure",
+    "created_at": "2026-12-19T07:00:38Z",
+    "run_started_at": "2026-12-19T07:00:38Z",
+    "updated_at": "2026-12-19T07:01:10Z",
+    "wall_sec": 32.0,
+    "html_url": "https://github.com/xp-w/se-lab9-ci-pipeline/actions/runs/50457385806",
+    "run_attempt": 1,
+    "path": ".github/workflows/test.yml",
+    "jobs": [
+      {
+        "id": 155688904638,
+        "name": "ci-gate",
+        "status": "completed",
+        "conclusion": "failure",
+        "started_at": "2026-12-19T07:00:55Z",
+        "completed_at": "2026-12-19T07:01:09Z",
+        "duration_sec": 14.0,
+        "html_url": "https://github.com/xp-w/se-lab9-ci-pipeline/actions/runs/50457385806/job/155688904638",
+        "runner_name": "GitHub Actions 1000000000",
+        "steps": [
+          {
+            "number": 1,
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:00:56Z",
+            "completed_at": "2026-12-19T07:00:57Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 2,
+            "name": "Checkout tested revision",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:00:57Z",
+            "completed_at": "2026-12-19T07:00:58Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 3,
+            "name": "Set up Python 3.12",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:00:58Z",
+            "completed_at": "2026-12-19T07:00:59Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 4,
+            "name": "Install test dependencies (serial baseline, no cache)",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:00:59Z",
+            "completed_at": "2026-12-19T07:01:05Z",
+            "duration_sec": 6.0
+          },
+          {
+            "number": 5,
+            "name": "Run lab1, lab3 and lab4 unit tests",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:01:05Z",
+            "completed_at": "2026-12-19T07:01:06Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 6,
+            "name": "Run lab5 API contract tests against a real local Flask process",
+            "status": "completed",
+            "conclusion": "failure",
+            "started_at": "2026-12-19T07:01:06Z",
+            "completed_at": "2026-12-19T07:01:06Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 11,
+            "name": "Post Set up Python 3.12",
+            "status": "completed",
+            "conclusion": "skipped",
+            "started_at": "2026-12-19T07:01:06Z",
+            "completed_at": "2026-12-19T07:01:06Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 12,
+            "name": "Post Checkout tested revision",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:01:06Z",
+            "completed_at": "2026-12-19T07:01:07Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 13,
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:01:07Z",
+            "completed_at": "2026-12-19T07:01:07Z",
+            "duration_sec": 0.0
+          }
+        ],
+        "log_file": "raw/run-50457385806-job-155688904638-ci-gate.log"
+      }
+    ]
+  },
+  {
+    "id": 50457487738,
+    "run_number": 2,
+    "name": "lab9-ci",
+    "display_title": "fix(lab5): honor the ROUND_HALF_UP amount contract",
+    "event": "pull_request",
+    "head_branch": "fix/lab5-rounding",
+    "head_sha": "c956736ba0303b4a2f9882b0ec9c3a62905a6fa4",
+    "status": "completed",
+    "conclusion": "failure",
+    "created_at": "2026-12-19T07:01:39Z",
+    "run_started_at": "2026-12-19T07:01:39Z",
+    "updated_at": "2026-12-19T07:01:57Z",
+    "wall_sec": 18.0,
+    "html_url": "https://github.com/xp-w/se-lab9-ci-pipeline/actions/runs/50457487738",
+    "run_attempt": 1,
+    "path": ".github/workflows/test.yml",
+    "jobs": [
+      {
+        "id": 155689210861,
+        "name": "ci-gate",
+        "status": "completed",
+        "conclusion": "failure",
+        "started_at": "2026-12-19T07:01:46Z",
+        "completed_at": "2026-12-19T07:01:56Z",
+        "duration_sec": 10.0,
+        "html_url": "https://github.com/xp-w/se-lab9-ci-pipeline/actions/runs/50457487738/job/155689210861",
+        "runner_name": "GitHub Actions 1000000001",
+        "steps": [
+          {
+            "number": 1,
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:01:46Z",
+            "completed_at": "2026-12-19T07:01:47Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 2,
+            "name": "Checkout tested revision",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:01:47Z",
+            "completed_at": "2026-12-19T07:01:48Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 3,
+            "name": "Set up Python 3.12",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:01:48Z",
+            "completed_at": "2026-12-19T07:01:48Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 4,
+            "name": "Install test dependencies (serial baseline, no cache)",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:01:48Z",
+            "completed_at": "2026-12-19T07:01:52Z",
+            "duration_sec": 4.0
+          },
+          {
+            "number": 5,
+            "name": "Run lab1, lab3 and lab4 unit tests",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:01:52Z",
+            "completed_at": "2026-12-19T07:01:53Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 6,
+            "name": "Run lab5 API contract tests against a real local Flask process",
+            "status": "completed",
+            "conclusion": "failure",
+            "started_at": "2026-12-19T07:01:53Z",
+            "completed_at": "2026-12-19T07:01:54Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 11,
+            "name": "Post Set up Python 3.12",
+            "status": "completed",
+            "conclusion": "skipped",
+            "started_at": "2026-12-19T07:01:54Z",
+            "completed_at": "2026-12-19T07:01:54Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 12,
+            "name": "Post Checkout tested revision",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:01:54Z",
+            "completed_at": "2026-12-19T07:01:54Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 13,
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:01:54Z",
+            "completed_at": "2026-12-19T07:01:54Z",
+            "duration_sec": 0.0
+          }
+        ],
+        "log_file": "raw/run-50457487738-job-155689210861-ci-gate.log"
+      }
+    ]
+  },
+  {
+    "id": 50457554691,
+    "run_number": 3,
+    "name": "lab9-ci",
+    "display_title": "fix(lab5): round amounts with decimal ROUND_HALF_UP",
+    "event": "push",
+    "head_branch": "fix/lab5-rounding",
+    "head_sha": "7fd1c0ef43b6c50900eccfe398498c2daf0fa1ad",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-19T07:02:21Z",
+    "run_started_at": "2026-12-19T07:02:21Z",
+    "updated_at": "2026-12-19T07:02:36Z",
+    "wall_sec": 15.0,
+    "html_url": "https://github.com/xp-w/se-lab9-ci-pipeline/actions/runs/50457554691",
+    "run_attempt": 1,
+    "path": ".github/workflows/test.yml",
+    "jobs": [
+      {
+        "id": 155689417579,
+        "name": "ci-gate",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-19T07:02:27Z",
+        "completed_at": "2026-12-19T07:02:35Z",
+        "duration_sec": 8.0,
+        "html_url": "https://github.com/xp-w/se-lab9-ci-pipeline/actions/runs/50457554691/job/155689417579",
+        "runner_name": "GitHub Actions 1000000002",
+        "steps": [
+          {
+            "number": 1,
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:02:28Z",
+            "completed_at": "2026-12-19T07:02:28Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 2,
+            "name": "Checkout tested revision",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:02:28Z",
+            "completed_at": "2026-12-19T07:02:29Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 3,
+            "name": "Set up Python 3.12",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:02:29Z",
+            "completed_at": "2026-12-19T07:02:29Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 4,
+            "name": "Install test dependencies (serial baseline, no cache)",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:02:29Z",
+            "completed_at": "2026-12-19T07:02:31Z",
+            "duration_sec": 2.0
+          },
+          {
+            "number": 5,
+            "name": "Run lab1, lab3 and lab4 unit tests",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:02:31Z",
+            "completed_at": "2026-12-19T07:02:32Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 6,
+            "name": "Run lab5 API contract tests against a real local Flask process",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:02:32Z",
+            "completed_at": "2026-12-19T07:02:32Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 11,
+            "name": "Post Set up Python 3.12",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:02:32Z",
+            "completed_at": "2026-12-19T07:02:32Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 12,
+            "name": "Post Checkout tested revision",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:02:32Z",
+            "completed_at": "2026-12-19T07:02:33Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 13,
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:02:33Z",
+            "completed_at": "2026-12-19T07:02:33Z",
+            "duration_sec": 0.0
+          }
+        ],
+        "log_file": "raw/run-50457554691-job-155689417579-ci-gate.log"
+      }
+    ]
+  },
+  {
+    "id": 50457559502,
+    "run_number": 4,
+    "name": "lab9-ci",
+    "display_title": "fix(lab5): honor the ROUND_HALF_UP amount contract",
+    "event": "pull_request",
+    "head_branch": "fix/lab5-rounding",
+    "head_sha": "7fd1c0ef43b6c50900eccfe398498c2daf0fa1ad",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-19T07:02:24Z",
+    "run_started_at": "2026-12-19T07:02:24Z",
+    "updated_at": "2026-12-19T07:03:02Z",
+    "wall_sec": 38.0,
+    "html_url": "https://github.com/xp-w/se-lab9-ci-pipeline/actions/runs/50457559502",
+    "run_attempt": 1,
+    "path": ".github/workflows/test.yml",
+    "jobs": [
+      {
+        "id": 155689432619,
+        "name": "ci-gate",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-19T07:02:45Z",
+        "completed_at": "2026-12-19T07:03:01Z",
+        "duration_sec": 16.0,
+        "html_url": "https://github.com/xp-w/se-lab9-ci-pipeline/actions/runs/50457559502/job/155689432619",
+        "runner_name": "GitHub Actions 1000000003",
+        "steps": [
+          {
+            "number": 1,
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:02:46Z",
+            "completed_at": "2026-12-19T07:02:48Z",
+            "duration_sec": 2.0
+          },
+          {
+            "number": 2,
+            "name": "Checkout tested revision",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:02:48Z",
+            "completed_at": "2026-12-19T07:02:48Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 3,
+            "name": "Set up Python 3.12",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:02:48Z",
+            "completed_at": "2026-12-19T07:02:49Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 4,
+            "name": "Install test dependencies (serial baseline, no cache)",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:02:49Z",
+            "completed_at": "2026-12-19T07:02:55Z",
+            "duration_sec": 6.0
+          },
+          {
+            "number": 5,
+            "name": "Run lab1, lab3 and lab4 unit tests",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:02:55Z",
+            "completed_at": "2026-12-19T07:02:57Z",
+            "duration_sec": 2.0
+          },
+          {
+            "number": 6,
+            "name": "Run lab5 API contract tests against a real local Flask process",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:02:57Z",
+            "completed_at": "2026-12-19T07:02:57Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 11,
+            "name": "Post Set up Python 3.12",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:02:57Z",
+            "completed_at": "2026-12-19T07:02:57Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 12,
+            "name": "Post Checkout tested revision",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:02:57Z",
+            "completed_at": "2026-12-19T07:02:58Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 13,
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:02:58Z",
+            "completed_at": "2026-12-19T07:02:58Z",
+            "duration_sec": 0.0
+          }
+        ],
+        "log_file": "raw/run-50457559502-job-155689432619-ci-gate.log"
+      }
+    ]
+  },
+  {
+    "id": 50457636777,
+    "run_number": 5,
+    "name": "lab9-ci",
+    "display_title": "fix(lab5): merge gray-to-green lab5 rounding fix (PR #1)",
+    "event": "push",
+    "head_branch": "main",
+    "head_sha": "a4724ec8f6cb272326b21f20e9594fa97429f7f0",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-19T07:03:15Z",
+    "run_started_at": "2026-12-19T07:03:15Z",
+    "updated_at": "2026-12-19T07:03:33Z",
+    "wall_sec": 18.0,
+    "html_url": "https://github.com/xp-w/se-lab9-ci-pipeline/actions/runs/50457636777",
+    "run_attempt": 1,
+    "path": ".github/workflows/test.yml",
+    "jobs": [
+      {
+        "id": 155689678495,
+        "name": "ci-gate",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-19T07:03:22Z",
+        "completed_at": "2026-12-19T07:03:33Z",
+        "duration_sec": 11.0,
+        "html_url": "https://github.com/xp-w/se-lab9-ci-pipeline/actions/runs/50457636777/job/155689678495",
+        "runner_name": "GitHub Actions 1000000004",
+        "steps": [
+          {
+            "number": 1,
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:03:22Z",
+            "completed_at": "2026-12-19T07:03:23Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 2,
+            "name": "Checkout tested revision",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:03:23Z",
+            "completed_at": "2026-12-19T07:03:24Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 3,
+            "name": "Set up Python 3.12",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:03:24Z",
+            "completed_at": "2026-12-19T07:03:24Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 4,
+            "name": "Install test dependencies (serial baseline, no cache)",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:03:24Z",
+            "completed_at": "2026-12-19T07:03:28Z",
+            "duration_sec": 4.0
+          },
+          {
+            "number": 5,
+            "name": "Run lab1, lab3 and lab4 unit tests",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:03:28Z",
+            "completed_at": "2026-12-19T07:03:29Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 6,
+            "name": "Run lab5 API contract tests against a real local Flask process",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:03:29Z",
+            "completed_at": "2026-12-19T07:03:30Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 11,
+            "name": "Post Set up Python 3.12",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:03:30Z",
+            "completed_at": "2026-12-19T07:03:30Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 12,
+            "name": "Post Checkout tested revision",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:03:30Z",
+            "completed_at": "2026-12-19T07:03:30Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 13,
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:03:30Z",
+            "completed_at": "2026-12-19T07:03:30Z",
+            "duration_sec": 0.0
+          }
+        ],
+        "log_file": "raw/run-50457636777-job-155689678495-ci-gate.log"
+      }
+    ]
+  },
+  {
+    "id": 50457719679,
+    "run_number": 6,
+    "name": "lab9-ci",
+    "display_title": "perf(ci): split unit and API tests into parallel jobs (no cache yet)",
+    "event": "push",
+    "head_branch": "perf/parallel-nocache",
+    "head_sha": "cabe01d0d72d8459cd73d9315a7433a974f51da7",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-19T07:04:10Z",
+    "run_started_at": "2026-12-19T07:04:10Z",
+    "updated_at": "2026-12-19T07:04:45Z",
+    "wall_sec": 35.0,
+    "html_url": "https://github.com/xp-w/se-lab9-ci-pipeline/actions/runs/50457719679",
+    "run_attempt": 1,
+    "path": ".github/workflows/test.yml",
+    "jobs": [
+      {
+        "id": 155689938754,
+        "name": "unit-tests",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-19T07:04:16Z",
+        "completed_at": "2026-12-19T07:04:27Z",
+        "duration_sec": 11.0,
+        "html_url": "https://github.com/xp-w/se-lab9-ci-pipeline/actions/runs/50457719679/job/155689938754",
+        "runner_name": "GitHub Actions 1000000005",
+        "steps": [
+          {
+            "number": 1,
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:04:17Z",
+            "completed_at": "2026-12-19T07:04:18Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 2,
+            "name": "Checkout tested revision",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:04:18Z",
+            "completed_at": "2026-12-19T07:04:18Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 3,
+            "name": "Set up Python 3.12",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:04:18Z",
+            "completed_at": "2026-12-19T07:04:18Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 4,
+            "name": "Install unit-test dependencies (parallel experiment, no cache)",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:04:18Z",
+            "completed_at": "2026-12-19T07:04:23Z",
+            "duration_sec": 5.0
+          },
+          {
+            "number": 5,
+            "name": "Run lab1, lab3 and lab4 unit tests",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:04:23Z",
+            "completed_at": "2026-12-19T07:04:24Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 9,
+            "name": "Post Set up Python 3.12",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:04:24Z",
+            "completed_at": "2026-12-19T07:04:25Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 10,
+            "name": "Post Checkout tested revision",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:04:25Z",
+            "completed_at": "2026-12-19T07:04:25Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 11,
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:04:25Z",
+            "completed_at": "2026-12-19T07:04:25Z",
+            "duration_sec": 0.0
+          }
+        ],
+        "log_file": "raw/run-50457719679-job-155689938754-unit-tests.log"
+      },
+      {
+        "id": 155689938957,
+        "name": "api-contract",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-19T07:04:29Z",
+        "completed_at": "2026-12-19T07:04:44Z",
+        "duration_sec": 15.0,
+        "html_url": "https://github.com/xp-w/se-lab9-ci-pipeline/actions/runs/50457719679/job/155689938957",
+        "runner_name": "GitHub Actions 1000000006",
+        "steps": [
+          {
+            "number": 1,
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:04:29Z",
+            "completed_at": "2026-12-19T07:04:31Z",
+            "duration_sec": 2.0
+          },
+          {
+            "number": 2,
+            "name": "Checkout tested revision",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:04:31Z",
+            "completed_at": "2026-12-19T07:04:32Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 3,
+            "name": "Set up Python 3.12",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:04:32Z",
+            "completed_at": "2026-12-19T07:04:33Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 4,
+            "name": "Install API-test dependencies (parallel experiment, no cache)",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:04:33Z",
+            "completed_at": "2026-12-19T07:04:40Z",
+            "duration_sec": 7.0
+          },
+          {
+            "number": 5,
+            "name": "Run lab5 API contract tests against a real local Flask process",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:04:40Z",
+            "completed_at": "2026-12-19T07:04:42Z",
+            "duration_sec": 2.0
+          },
+          {
+            "number": 9,
+            "name": "Post Set up Python 3.12",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:04:42Z",
+            "completed_at": "2026-12-19T07:04:42Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 10,
+            "name": "Post Checkout tested revision",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:04:42Z",
+            "completed_at": "2026-12-19T07:04:42Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 11,
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:04:42Z",
+            "completed_at": "2026-12-19T07:04:42Z",
+            "duration_sec": 0.0
+          }
+        ],
+        "log_file": "raw/run-50457719679-job-155689938957-api-contract.log"
+      }
+    ]
+  },
+  {
+    "id": 50457728256,
+    "run_number": 7,
+    "name": "lab9-ci",
+    "display_title": "perf(ci): run unit and API jobs in parallel (uncached measurement)",
+    "event": "pull_request",
+    "head_branch": "perf/parallel-nocache",
+    "head_sha": "cabe01d0d72d8459cd73d9315a7433a974f51da7",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-19T07:04:16Z",
+    "run_started_at": "2026-12-19T07:04:16Z",
+    "updated_at": "2026-12-19T07:04:48Z",
+    "wall_sec": 32.0,
+    "html_url": "https://github.com/xp-w/se-lab9-ci-pipeline/actions/runs/50457728256",
+    "run_attempt": 1,
+    "path": ".github/workflows/test.yml",
+    "jobs": [
+      {
+        "id": 155689965921,
+        "name": "api-contract",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-19T07:04:33Z",
+        "completed_at": "2026-12-19T07:04:47Z",
+        "duration_sec": 14.0,
+        "html_url": "https://github.com/xp-w/se-lab9-ci-pipeline/actions/runs/50457728256/job/155689965921",
+        "runner_name": "GitHub Actions 1000000007",
+        "steps": [
+          {
+            "number": 1,
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:04:34Z",
+            "completed_at": "2026-12-19T07:04:35Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 2,
+            "name": "Checkout tested revision",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:04:35Z",
+            "completed_at": "2026-12-19T07:04:36Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 3,
+            "name": "Set up Python 3.12",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:04:36Z",
+            "completed_at": "2026-12-19T07:04:37Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 4,
+            "name": "Install API-test dependencies (parallel experiment, no cache)",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:04:37Z",
+            "completed_at": "2026-12-19T07:04:43Z",
+            "duration_sec": 6.0
+          },
+          {
+            "number": 5,
+            "name": "Run lab5 API contract tests against a real local Flask process",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:04:43Z",
+            "completed_at": "2026-12-19T07:04:44Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 9,
+            "name": "Post Set up Python 3.12",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:04:44Z",
+            "completed_at": "2026-12-19T07:04:44Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 10,
+            "name": "Post Checkout tested revision",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:04:44Z",
+            "completed_at": "2026-12-19T07:04:45Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 11,
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:04:45Z",
+            "completed_at": "2026-12-19T07:04:45Z",
+            "duration_sec": 0.0
+          }
+        ],
+        "log_file": "raw/run-50457728256-job-155689965921-api-contract.log"
+      },
+      {
+        "id": 155689966132,
+        "name": "unit-tests",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-19T07:04:26Z",
+        "completed_at": "2026-12-19T07:04:40Z",
+        "duration_sec": 14.0,
+        "html_url": "https://github.com/xp-w/se-lab9-ci-pipeline/actions/runs/50457728256/job/155689966132",
+        "runner_name": "GitHub Actions 1000000008",
+        "steps": [
+          {
+            "number": 1,
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:04:27Z",
+            "completed_at": "2026-12-19T07:04:29Z",
+            "duration_sec": 2.0
+          },
+          {
+            "number": 2,
+            "name": "Checkout tested revision",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:04:29Z",
+            "completed_at": "2026-12-19T07:04:30Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 3,
+            "name": "Set up Python 3.12",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:04:30Z",
+            "completed_at": "2026-12-19T07:04:30Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 4,
+            "name": "Install unit-test dependencies (parallel experiment, no cache)",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:04:30Z",
+            "completed_at": "2026-12-19T07:04:35Z",
+            "duration_sec": 5.0
+          },
+          {
+            "number": 5,
+            "name": "Run lab1, lab3 and lab4 unit tests",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:04:35Z",
+            "completed_at": "2026-12-19T07:04:37Z",
+            "duration_sec": 2.0
+          },
+          {
+            "number": 9,
+            "name": "Post Set up Python 3.12",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:04:37Z",
+            "completed_at": "2026-12-19T07:04:37Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 10,
+            "name": "Post Checkout tested revision",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:04:37Z",
+            "completed_at": "2026-12-19T07:04:37Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 11,
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:04:37Z",
+            "completed_at": "2026-12-19T07:04:37Z",
+            "duration_sec": 0.0
+          }
+        ],
+        "log_file": "raw/run-50457728256-job-155689966132-unit-tests.log"
+      }
+    ]
+  },
+  {
+    "id": 50457802948,
+    "run_number": 8,
+    "name": "lab9-ci",
+    "display_title": "perf(ci): merge parallel uncached experiment (PR #2)",
+    "event": "push",
+    "head_branch": "main",
+    "head_sha": "0b0d1d97bffbf837a8699731a44aff7c63f05364",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-19T07:05:05Z",
+    "run_started_at": "2026-12-19T07:05:05Z",
+    "updated_at": "2026-12-19T07:05:26Z",
+    "wall_sec": 21.0,
+    "html_url": "https://github.com/xp-w/se-lab9-ci-pipeline/actions/runs/50457802948",
+    "run_attempt": 1,
+    "path": ".github/workflows/test.yml",
+    "jobs": [
+      {
+        "id": 155690203028,
+        "name": "unit-tests",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-19T07:05:11Z",
+        "completed_at": "2026-12-19T07:05:22Z",
+        "duration_sec": 11.0,
+        "html_url": "https://github.com/xp-w/se-lab9-ci-pipeline/actions/runs/50457802948/job/155690203028",
+        "runner_name": "GitHub Actions 1000000009",
+        "steps": [
+          {
+            "number": 1,
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:05:12Z",
+            "completed_at": "2026-12-19T07:05:13Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 2,
+            "name": "Checkout tested revision",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:05:13Z",
+            "completed_at": "2026-12-19T07:05:13Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 3,
+            "name": "Set up Python 3.12",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:05:13Z",
+            "completed_at": "2026-12-19T07:05:14Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 4,
+            "name": "Install unit-test dependencies (parallel experiment, no cache)",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:05:14Z",
+            "completed_at": "2026-12-19T07:05:19Z",
+            "duration_sec": 5.0
+          },
+          {
+            "number": 5,
+            "name": "Run lab1, lab3 and lab4 unit tests",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:05:19Z",
+            "completed_at": "2026-12-19T07:05:20Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 9,
+            "name": "Post Set up Python 3.12",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:05:20Z",
+            "completed_at": "2026-12-19T07:05:20Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 10,
+            "name": "Post Checkout tested revision",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:05:20Z",
+            "completed_at": "2026-12-19T07:05:21Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 11,
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:05:21Z",
+            "completed_at": "2026-12-19T07:05:21Z",
+            "duration_sec": 0.0
+          }
+        ],
+        "log_file": "raw/run-50457802948-job-155690203028-unit-tests.log"
+      },
+      {
+        "id": 155690203302,
+        "name": "api-contract",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-19T07:05:11Z",
+        "completed_at": "2026-12-19T07:05:25Z",
+        "duration_sec": 14.0,
+        "html_url": "https://github.com/xp-w/se-lab9-ci-pipeline/actions/runs/50457802948/job/155690203302",
+        "runner_name": "GitHub Actions 1000000010",
+        "steps": [
+          {
+            "number": 1,
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:05:12Z",
+            "completed_at": "2026-12-19T07:05:13Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 2,
+            "name": "Checkout tested revision",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:05:13Z",
+            "completed_at": "2026-12-19T07:05:14Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 3,
+            "name": "Set up Python 3.12",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:05:14Z",
+            "completed_at": "2026-12-19T07:05:14Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 4,
+            "name": "Install API-test dependencies (parallel experiment, no cache)",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:05:14Z",
+            "completed_at": "2026-12-19T07:05:21Z",
+            "duration_sec": 7.0
+          },
+          {
+            "number": 5,
+            "name": "Run lab5 API contract tests against a real local Flask process",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:05:21Z",
+            "completed_at": "2026-12-19T07:05:22Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 9,
+            "name": "Post Set up Python 3.12",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:05:22Z",
+            "completed_at": "2026-12-19T07:05:22Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 10,
+            "name": "Post Checkout tested revision",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:05:22Z",
+            "completed_at": "2026-12-19T07:05:23Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 11,
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:05:23Z",
+            "completed_at": "2026-12-19T07:05:23Z",
+            "duration_sec": 0.0
+          }
+        ],
+        "log_file": "raw/run-50457802948-job-155690203302-api-contract.log"
+      }
+    ]
+  },
+  {
+    "id": 50457836855,
+    "run_number": 9,
+    "name": "lab9-ci",
+    "display_title": "perf(ci): cache pip downloads per job and dependency hash",
+    "event": "push",
+    "head_branch": "perf/parallel-cache",
+    "head_sha": "790669f4510ce0a97c38c122a6a26fa67e9de48b",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-19T07:05:24Z",
+    "run_started_at": "2026-12-19T07:05:24Z",
+    "updated_at": "2026-12-19T07:05:42Z",
+    "wall_sec": 18.0,
+    "html_url": "https://github.com/xp-w/se-lab9-ci-pipeline/actions/runs/50457836855",
+    "run_attempt": 1,
+    "path": ".github/workflows/test.yml",
+    "jobs": [
+      {
+        "id": 155690304889,
+        "name": "api-contract",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-19T07:05:32Z",
+        "completed_at": "2026-12-19T07:05:42Z",
+        "duration_sec": 10.0,
+        "html_url": "https://github.com/xp-w/se-lab9-ci-pipeline/actions/runs/50457836855/job/155690304889",
+        "runner_name": "GitHub Actions 1000000011",
+        "steps": [
+          {
+            "number": 1,
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:05:32Z",
+            "completed_at": "2026-12-19T07:05:33Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 2,
+            "name": "Checkout tested revision",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:05:33Z",
+            "completed_at": "2026-12-19T07:05:34Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 3,
+            "name": "Set up Python 3.12",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:05:34Z",
+            "completed_at": "2026-12-19T07:05:34Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 4,
+            "name": "Restore pip cache for API-test dependencies",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:05:34Z",
+            "completed_at": "2026-12-19T07:05:35Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 5,
+            "name": "Report API pip cache result",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:05:35Z",
+            "completed_at": "2026-12-19T07:05:35Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 6,
+            "name": "Install API-test dependencies (parallel + pip cache)",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:05:35Z",
+            "completed_at": "2026-12-19T07:05:38Z",
+            "duration_sec": 3.0
+          },
+          {
+            "number": 7,
+            "name": "Run lab5 API contract tests against a real local Flask process",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:05:38Z",
+            "completed_at": "2026-12-19T07:05:39Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 12,
+            "name": "Post Restore pip cache for API-test dependencies",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:05:39Z",
+            "completed_at": "2026-12-19T07:05:40Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 13,
+            "name": "Post Set up Python 3.12",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:05:40Z",
+            "completed_at": "2026-12-19T07:05:40Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 14,
+            "name": "Post Checkout tested revision",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:05:40Z",
+            "completed_at": "2026-12-19T07:05:40Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 15,
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:05:40Z",
+            "completed_at": "2026-12-19T07:05:40Z",
+            "duration_sec": 0.0
+          }
+        ],
+        "log_file": "raw/run-50457836855-job-155690304889-api-contract.log"
+      },
+      {
+        "id": 155690305053,
+        "name": "unit-tests",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-19T07:05:32Z",
+        "completed_at": "2026-12-19T07:05:40Z",
+        "duration_sec": 8.0,
+        "html_url": "https://github.com/xp-w/se-lab9-ci-pipeline/actions/runs/50457836855/job/155690305053",
+        "runner_name": "GitHub Actions 1000000012",
+        "steps": [
+          {
+            "number": 1,
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:05:32Z",
+            "completed_at": "2026-12-19T07:05:33Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 2,
+            "name": "Checkout tested revision",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:05:33Z",
+            "completed_at": "2026-12-19T07:05:34Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 3,
+            "name": "Set up Python 3.12",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:05:34Z",
+            "completed_at": "2026-12-19T07:05:34Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 4,
+            "name": "Restore pip cache for unit-test dependencies",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:05:34Z",
+            "completed_at": "2026-12-19T07:05:34Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 5,
+            "name": "Report unit pip cache result",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:05:34Z",
+            "completed_at": "2026-12-19T07:05:34Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 6,
+            "name": "Install unit-test dependencies (parallel + pip cache)",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:05:34Z",
+            "completed_at": "2026-12-19T07:05:36Z",
+            "duration_sec": 2.0
+          },
+          {
+            "number": 7,
+            "name": "Run lab1, lab3 and lab4 unit tests",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:05:36Z",
+            "completed_at": "2026-12-19T07:05:38Z",
+            "duration_sec": 2.0
+          },
+          {
+            "number": 12,
+            "name": "Post Restore pip cache for unit-test dependencies",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:05:38Z",
+            "completed_at": "2026-12-19T07:05:38Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 13,
+            "name": "Post Set up Python 3.12",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:05:38Z",
+            "completed_at": "2026-12-19T07:05:38Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 14,
+            "name": "Post Checkout tested revision",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:05:38Z",
+            "completed_at": "2026-12-19T07:05:39Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 15,
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:05:39Z",
+            "completed_at": "2026-12-19T07:05:39Z",
+            "duration_sec": 0.0
+          }
+        ],
+        "log_file": "raw/run-50457836855-job-155690305053-unit-tests.log"
+      }
+    ]
+  },
+  {
+    "id": 50457845091,
+    "run_number": 10,
+    "name": "lab9-ci",
+    "display_title": "perf(ci): add explicit pip dependency caches (cold then warm)",
+    "event": "pull_request",
+    "head_branch": "perf/parallel-cache",
+    "head_sha": "790669f4510ce0a97c38c122a6a26fa67e9de48b",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-19T07:05:30Z",
+    "run_started_at": "2026-12-19T07:05:30Z",
+    "updated_at": "2026-12-19T07:05:48Z",
+    "wall_sec": 18.0,
+    "html_url": "https://github.com/xp-w/se-lab9-ci-pipeline/actions/runs/50457845091",
+    "run_attempt": 1,
+    "path": ".github/workflows/test.yml",
+    "jobs": [
+      {
+        "id": 155690329809,
+        "name": "unit-tests",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-19T07:05:36Z",
+        "completed_at": "2026-12-19T07:05:47Z",
+        "duration_sec": 11.0,
+        "html_url": "https://github.com/xp-w/se-lab9-ci-pipeline/actions/runs/50457845091/job/155690329809",
+        "runner_name": "GitHub Actions 1000000013",
+        "steps": [
+          {
+            "number": 1,
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:05:36Z",
+            "completed_at": "2026-12-19T07:05:38Z",
+            "duration_sec": 2.0
+          },
+          {
+            "number": 2,
+            "name": "Checkout tested revision",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:05:38Z",
+            "completed_at": "2026-12-19T07:05:39Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 3,
+            "name": "Set up Python 3.12",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:05:39Z",
+            "completed_at": "2026-12-19T07:05:39Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 4,
+            "name": "Restore pip cache for unit-test dependencies",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:05:39Z",
+            "completed_at": "2026-12-19T07:05:39Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 5,
+            "name": "Report unit pip cache result",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:05:39Z",
+            "completed_at": "2026-12-19T07:05:40Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 6,
+            "name": "Install unit-test dependencies (parallel + pip cache)",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:05:40Z",
+            "completed_at": "2026-12-19T07:05:44Z",
+            "duration_sec": 4.0
+          },
+          {
+            "number": 7,
+            "name": "Run lab1, lab3 and lab4 unit tests",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:05:44Z",
+            "completed_at": "2026-12-19T07:05:45Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 12,
+            "name": "Post Restore pip cache for unit-test dependencies",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:05:45Z",
+            "completed_at": "2026-12-19T07:05:45Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 13,
+            "name": "Post Set up Python 3.12",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:05:45Z",
+            "completed_at": "2026-12-19T07:05:46Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 14,
+            "name": "Post Checkout tested revision",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:05:46Z",
+            "completed_at": "2026-12-19T07:05:46Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 15,
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:05:46Z",
+            "completed_at": "2026-12-19T07:05:46Z",
+            "duration_sec": 0.0
+          }
+        ],
+        "log_file": "raw/run-50457845091-job-155690329809-unit-tests.log"
+      },
+      {
+        "id": 155690330094,
+        "name": "api-contract",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-19T07:05:37Z",
+        "completed_at": "2026-12-19T07:05:48Z",
+        "duration_sec": 11.0,
+        "html_url": "https://github.com/xp-w/se-lab9-ci-pipeline/actions/runs/50457845091/job/155690330094",
+        "runner_name": "GitHub Actions 1000000014",
+        "steps": [
+          {
+            "number": 1,
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:05:37Z",
+            "completed_at": "2026-12-19T07:05:38Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 2,
+            "name": "Checkout tested revision",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:05:38Z",
+            "completed_at": "2026-12-19T07:05:39Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 3,
+            "name": "Set up Python 3.12",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:05:39Z",
+            "completed_at": "2026-12-19T07:05:39Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 4,
+            "name": "Restore pip cache for API-test dependencies",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:05:39Z",
+            "completed_at": "2026-12-19T07:05:39Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 5,
+            "name": "Report API pip cache result",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:05:39Z",
+            "completed_at": "2026-12-19T07:05:39Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 6,
+            "name": "Install API-test dependencies (parallel + pip cache)",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:05:39Z",
+            "completed_at": "2026-12-19T07:05:44Z",
+            "duration_sec": 5.0
+          },
+          {
+            "number": 7,
+            "name": "Run lab5 API contract tests against a real local Flask process",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:05:45Z",
+            "completed_at": "2026-12-19T07:05:45Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 12,
+            "name": "Post Restore pip cache for API-test dependencies",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:05:45Z",
+            "completed_at": "2026-12-19T07:05:46Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 13,
+            "name": "Post Set up Python 3.12",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:05:46Z",
+            "completed_at": "2026-12-19T07:05:46Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 14,
+            "name": "Post Checkout tested revision",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:05:46Z",
+            "completed_at": "2026-12-19T07:05:46Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 15,
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:05:46Z",
+            "completed_at": "2026-12-19T07:05:46Z",
+            "duration_sec": 0.0
+          }
+        ],
+        "log_file": "raw/run-50457845091-job-155690330094-api-contract.log"
+      }
+    ]
+  },
+  {
+    "id": 50457904997,
+    "run_number": 11,
+    "name": "lab9-ci",
+    "display_title": "chore(ci): rerun identical tree to measure warm pip cache",
+    "event": "push",
+    "head_branch": "perf/parallel-cache",
+    "head_sha": "2a4e95b1a6675e750eaf46704f19917e212c958d",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-19T07:06:08Z",
+    "run_started_at": "2026-12-19T07:06:08Z",
+    "updated_at": "2026-12-19T07:06:28Z",
+    "wall_sec": 20.0,
+    "html_url": "https://github.com/xp-w/se-lab9-ci-pipeline/actions/runs/50457904997",
+    "run_attempt": 1,
+    "path": ".github/workflows/test.yml",
+    "jobs": [
+      {
+        "id": 155690524791,
+        "name": "unit-tests",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-19T07:06:16Z",
+        "completed_at": "2026-12-19T07:06:26Z",
+        "duration_sec": 10.0,
+        "html_url": "https://github.com/xp-w/se-lab9-ci-pipeline/actions/runs/50457904997/job/155690524791",
+        "runner_name": "GitHub Actions 1000000015",
+        "steps": [
+          {
+            "number": 1,
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:06:17Z",
+            "completed_at": "2026-12-19T07:06:17Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 2,
+            "name": "Checkout tested revision",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:06:17Z",
+            "completed_at": "2026-12-19T07:06:19Z",
+            "duration_sec": 2.0
+          },
+          {
+            "number": 3,
+            "name": "Set up Python 3.12",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:06:19Z",
+            "completed_at": "2026-12-19T07:06:19Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 4,
+            "name": "Restore pip cache for unit-test dependencies",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:06:19Z",
+            "completed_at": "2026-12-19T07:06:20Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 5,
+            "name": "Report unit pip cache result",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:06:20Z",
+            "completed_at": "2026-12-19T07:06:20Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 6,
+            "name": "Install unit-test dependencies (parallel + pip cache)",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:06:20Z",
+            "completed_at": "2026-12-19T07:06:22Z",
+            "duration_sec": 2.0
+          },
+          {
+            "number": 7,
+            "name": "Run lab1, lab3 and lab4 unit tests",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:06:22Z",
+            "completed_at": "2026-12-19T07:06:23Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 12,
+            "name": "Post Restore pip cache for unit-test dependencies",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:06:23Z",
+            "completed_at": "2026-12-19T07:06:23Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 13,
+            "name": "Post Set up Python 3.12",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:06:23Z",
+            "completed_at": "2026-12-19T07:06:23Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 14,
+            "name": "Post Checkout tested revision",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:06:23Z",
+            "completed_at": "2026-12-19T07:06:24Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 15,
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:06:24Z",
+            "completed_at": "2026-12-19T07:06:24Z",
+            "duration_sec": 0.0
+          }
+        ],
+        "log_file": "raw/run-50457904997-job-155690524791-unit-tests.log"
+      },
+      {
+        "id": 155690525001,
+        "name": "api-contract",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-19T07:06:15Z",
+        "completed_at": "2026-12-19T07:06:27Z",
+        "duration_sec": 12.0,
+        "html_url": "https://github.com/xp-w/se-lab9-ci-pipeline/actions/runs/50457904997/job/155690525001",
+        "runner_name": "GitHub Actions 1000000016",
+        "steps": [
+          {
+            "number": 1,
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:06:16Z",
+            "completed_at": "2026-12-19T07:06:17Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 2,
+            "name": "Checkout tested revision",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:06:17Z",
+            "completed_at": "2026-12-19T07:06:18Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 3,
+            "name": "Set up Python 3.12",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:06:18Z",
+            "completed_at": "2026-12-19T07:06:18Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 4,
+            "name": "Restore pip cache for API-test dependencies",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:06:18Z",
+            "completed_at": "2026-12-19T07:06:20Z",
+            "duration_sec": 2.0
+          },
+          {
+            "number": 5,
+            "name": "Report API pip cache result",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:06:20Z",
+            "completed_at": "2026-12-19T07:06:20Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 6,
+            "name": "Install API-test dependencies (parallel + pip cache)",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:06:20Z",
+            "completed_at": "2026-12-19T07:06:23Z",
+            "duration_sec": 3.0
+          },
+          {
+            "number": 7,
+            "name": "Run lab5 API contract tests against a real local Flask process",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:06:23Z",
+            "completed_at": "2026-12-19T07:06:24Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 12,
+            "name": "Post Restore pip cache for API-test dependencies",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:06:24Z",
+            "completed_at": "2026-12-19T07:06:24Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 13,
+            "name": "Post Set up Python 3.12",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:06:24Z",
+            "completed_at": "2026-12-19T07:06:24Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 14,
+            "name": "Post Checkout tested revision",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:06:24Z",
+            "completed_at": "2026-12-19T07:06:25Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 15,
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:06:25Z",
+            "completed_at": "2026-12-19T07:06:25Z",
+            "duration_sec": 0.0
+          }
+        ],
+        "log_file": "raw/run-50457904997-job-155690525001-api-contract.log"
+      }
+    ]
+  },
+  {
+    "id": 50457909278,
+    "run_number": 12,
+    "name": "lab9-ci",
+    "display_title": "perf(ci): add explicit pip dependency caches (cold then warm)",
+    "event": "pull_request",
+    "head_branch": "perf/parallel-cache",
+    "head_sha": "2a4e95b1a6675e750eaf46704f19917e212c958d",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-19T07:06:11Z",
+    "run_started_at": "2026-12-19T07:06:11Z",
+    "updated_at": "2026-12-19T07:06:27Z",
+    "wall_sec": 16.0,
+    "html_url": "https://github.com/xp-w/se-lab9-ci-pipeline/actions/runs/50457909278",
+    "run_attempt": 1,
+    "path": ".github/workflows/test.yml",
+    "jobs": [
+      {
+        "id": 155690537984,
+        "name": "unit-tests",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-19T07:06:17Z",
+        "completed_at": "2026-12-19T07:06:25Z",
+        "duration_sec": 8.0,
+        "html_url": "https://github.com/xp-w/se-lab9-ci-pipeline/actions/runs/50457909278/job/155690537984",
+        "runner_name": "GitHub Actions 1000000017",
+        "steps": [
+          {
+            "number": 1,
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:06:17Z",
+            "completed_at": "2026-12-19T07:06:18Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 2,
+            "name": "Checkout tested revision",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:06:18Z",
+            "completed_at": "2026-12-19T07:06:19Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 3,
+            "name": "Set up Python 3.12",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:06:19Z",
+            "completed_at": "2026-12-19T07:06:19Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 4,
+            "name": "Restore pip cache for unit-test dependencies",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:06:19Z",
+            "completed_at": "2026-12-19T07:06:20Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 5,
+            "name": "Report unit pip cache result",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:06:20Z",
+            "completed_at": "2026-12-19T07:06:20Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 6,
+            "name": "Install unit-test dependencies (parallel + pip cache)",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:06:20Z",
+            "completed_at": "2026-12-19T07:06:22Z",
+            "duration_sec": 2.0
+          },
+          {
+            "number": 7,
+            "name": "Run lab1, lab3 and lab4 unit tests",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:06:22Z",
+            "completed_at": "2026-12-19T07:06:22Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 12,
+            "name": "Post Restore pip cache for unit-test dependencies",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:06:22Z",
+            "completed_at": "2026-12-19T07:06:23Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 13,
+            "name": "Post Set up Python 3.12",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:06:23Z",
+            "completed_at": "2026-12-19T07:06:23Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 14,
+            "name": "Post Checkout tested revision",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:06:23Z",
+            "completed_at": "2026-12-19T07:06:23Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 15,
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:06:23Z",
+            "completed_at": "2026-12-19T07:06:23Z",
+            "duration_sec": 0.0
+          }
+        ],
+        "log_file": "raw/run-50457909278-job-155690537984-unit-tests.log"
+      },
+      {
+        "id": 155690538163,
+        "name": "api-contract",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-19T07:06:17Z",
+        "completed_at": "2026-12-19T07:06:26Z",
+        "duration_sec": 9.0,
+        "html_url": "https://github.com/xp-w/se-lab9-ci-pipeline/actions/runs/50457909278/job/155690538163",
+        "runner_name": "GitHub Actions 1000000018",
+        "steps": [
+          {
+            "number": 1,
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:06:17Z",
+            "completed_at": "2026-12-19T07:06:18Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 2,
+            "name": "Checkout tested revision",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:06:18Z",
+            "completed_at": "2026-12-19T07:06:19Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 3,
+            "name": "Set up Python 3.12",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:06:19Z",
+            "completed_at": "2026-12-19T07:06:19Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 4,
+            "name": "Restore pip cache for API-test dependencies",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:06:19Z",
+            "completed_at": "2026-12-19T07:06:20Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 5,
+            "name": "Report API pip cache result",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:06:20Z",
+            "completed_at": "2026-12-19T07:06:20Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 6,
+            "name": "Install API-test dependencies (parallel + pip cache)",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:06:20Z",
+            "completed_at": "2026-12-19T07:06:23Z",
+            "duration_sec": 3.0
+          },
+          {
+            "number": 7,
+            "name": "Run lab5 API contract tests against a real local Flask process",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:06:23Z",
+            "completed_at": "2026-12-19T07:06:24Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 12,
+            "name": "Post Restore pip cache for API-test dependencies",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:06:24Z",
+            "completed_at": "2026-12-19T07:06:24Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 13,
+            "name": "Post Set up Python 3.12",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:06:24Z",
+            "completed_at": "2026-12-19T07:06:24Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 14,
+            "name": "Post Checkout tested revision",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:06:24Z",
+            "completed_at": "2026-12-19T07:06:24Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 15,
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:06:24Z",
+            "completed_at": "2026-12-19T07:06:24Z",
+            "duration_sec": 0.0
+          }
+        ],
+        "log_file": "raw/run-50457909278-job-155690538163-api-contract.log"
+      }
+    ]
+  },
+  {
+    "id": 50457984889,
+    "run_number": 13,
+    "name": "lab9-ci",
+    "display_title": "perf(ci): merge parallel cached experiment (PR #3)",
+    "event": "push",
+    "head_branch": "main",
+    "head_sha": "94208a46c5efc902e702e7ea7d039995c59b1cc8",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-19T07:07:02Z",
+    "run_started_at": "2026-12-19T07:07:02Z",
+    "updated_at": "2026-12-19T07:07:41Z",
+    "wall_sec": 39.0,
+    "html_url": "https://github.com/xp-w/se-lab9-ci-pipeline/actions/runs/50457984889",
+    "run_attempt": 1,
+    "path": ".github/workflows/test.yml",
+    "jobs": [
+      {
+        "id": 155690782732,
+        "name": "unit-tests",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-19T07:07:24Z",
+        "completed_at": "2026-12-19T07:07:41Z",
+        "duration_sec": 17.0,
+        "html_url": "https://github.com/xp-w/se-lab9-ci-pipeline/actions/runs/50457984889/job/155690782732",
+        "runner_name": "GitHub Actions 1000000019",
+        "steps": [
+          {
+            "number": 1,
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:07:25Z",
+            "completed_at": "2026-12-19T07:07:27Z",
+            "duration_sec": 2.0
+          },
+          {
+            "number": 2,
+            "name": "Checkout tested revision",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:07:27Z",
+            "completed_at": "2026-12-19T07:07:28Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 3,
+            "name": "Set up Python 3.12",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:07:28Z",
+            "completed_at": "2026-12-19T07:07:28Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 4,
+            "name": "Restore pip cache for unit-test dependencies",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:07:28Z",
+            "completed_at": "2026-12-19T07:07:29Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 5,
+            "name": "Report unit pip cache result",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:07:29Z",
+            "completed_at": "2026-12-19T07:07:29Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 6,
+            "name": "Install unit-test dependencies (parallel + pip cache)",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:07:29Z",
+            "completed_at": "2026-12-19T07:07:35Z",
+            "duration_sec": 6.0
+          },
+          {
+            "number": 7,
+            "name": "Run lab1, lab3 and lab4 unit tests",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:07:35Z",
+            "completed_at": "2026-12-19T07:07:36Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 12,
+            "name": "Post Restore pip cache for unit-test dependencies",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:07:36Z",
+            "completed_at": "2026-12-19T07:07:38Z",
+            "duration_sec": 2.0
+          },
+          {
+            "number": 13,
+            "name": "Post Set up Python 3.12",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:07:38Z",
+            "completed_at": "2026-12-19T07:07:38Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 14,
+            "name": "Post Checkout tested revision",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:07:38Z",
+            "completed_at": "2026-12-19T07:07:38Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 15,
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:07:38Z",
+            "completed_at": "2026-12-19T07:07:38Z",
+            "duration_sec": 0.0
+          }
+        ],
+        "log_file": "raw/run-50457984889-job-155690782732-unit-tests.log"
+      },
+      {
+        "id": 155690782969,
+        "name": "api-contract",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-19T07:07:09Z",
+        "completed_at": "2026-12-19T07:07:18Z",
+        "duration_sec": 9.0,
+        "html_url": "https://github.com/xp-w/se-lab9-ci-pipeline/actions/runs/50457984889/job/155690782969",
+        "runner_name": "GitHub Actions 1000000020",
+        "steps": [
+          {
+            "number": 1,
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:07:09Z",
+            "completed_at": "2026-12-19T07:07:10Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 2,
+            "name": "Checkout tested revision",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:07:10Z",
+            "completed_at": "2026-12-19T07:07:11Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 3,
+            "name": "Set up Python 3.12",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:07:11Z",
+            "completed_at": "2026-12-19T07:07:11Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 4,
+            "name": "Restore pip cache for API-test dependencies",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:07:11Z",
+            "completed_at": "2026-12-19T07:07:11Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 5,
+            "name": "Report API pip cache result",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:07:11Z",
+            "completed_at": "2026-12-19T07:07:11Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 6,
+            "name": "Install API-test dependencies (parallel + pip cache)",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:07:11Z",
+            "completed_at": "2026-12-19T07:07:14Z",
+            "duration_sec": 3.0
+          },
+          {
+            "number": 7,
+            "name": "Run lab5 API contract tests against a real local Flask process",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:07:14Z",
+            "completed_at": "2026-12-19T07:07:16Z",
+            "duration_sec": 2.0
+          },
+          {
+            "number": 12,
+            "name": "Post Restore pip cache for API-test dependencies",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:07:16Z",
+            "completed_at": "2026-12-19T07:07:17Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 13,
+            "name": "Post Set up Python 3.12",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:07:17Z",
+            "completed_at": "2026-12-19T07:07:17Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 14,
+            "name": "Post Checkout tested revision",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:07:17Z",
+            "completed_at": "2026-12-19T07:07:17Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 15,
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:07:17Z",
+            "completed_at": "2026-12-19T07:07:17Z",
+            "duration_sec": 0.0
+          }
+        ],
+        "log_file": "raw/run-50457984889-job-155690782969-api-contract.log"
+      }
+    ]
+  },
+  {
+    "id": 50458007200,
+    "run_number": 14,
+    "name": "lab9-ci",
+    "display_title": "perf(ci): test single-job pipeline with combined pip cache",
+    "event": "push",
+    "head_branch": "perf/serial-cache",
+    "head_sha": "6725017523ea70dd2a3821252ef07691c0c454f2",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-19T07:07:15Z",
+    "run_started_at": "2026-12-19T07:07:15Z",
+    "updated_at": "2026-12-19T07:07:33Z",
+    "wall_sec": 18.0,
+    "html_url": "https://github.com/xp-w/se-lab9-ci-pipeline/actions/runs/50458007200",
+    "run_attempt": 1,
+    "path": ".github/workflows/test.yml",
+    "jobs": [
+      {
+        "id": 155690850977,
+        "name": "ci-gate",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-19T07:07:21Z",
+        "completed_at": "2026-12-19T07:07:32Z",
+        "duration_sec": 11.0,
+        "html_url": "https://github.com/xp-w/se-lab9-ci-pipeline/actions/runs/50458007200/job/155690850977",
+        "runner_name": "GitHub Actions 1000000021",
+        "steps": [
+          {
+            "number": 1,
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:07:22Z",
+            "completed_at": "2026-12-19T07:07:23Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 2,
+            "name": "Checkout tested revision",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:07:23Z",
+            "completed_at": "2026-12-19T07:07:23Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 3,
+            "name": "Set up Python 3.12",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:07:23Z",
+            "completed_at": "2026-12-19T07:07:23Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 4,
+            "name": "Restore pip download cache",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:07:23Z",
+            "completed_at": "2026-12-19T07:07:24Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 5,
+            "name": "Report pip cache result",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:07:24Z",
+            "completed_at": "2026-12-19T07:07:24Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 6,
+            "name": "Install all test dependencies (pip cache enabled)",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:07:24Z",
+            "completed_at": "2026-12-19T07:07:28Z",
+            "duration_sec": 4.0
+          },
+          {
+            "number": 7,
+            "name": "Run lab1, lab3 and lab4 unit tests",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:07:28Z",
+            "completed_at": "2026-12-19T07:07:30Z",
+            "duration_sec": 2.0
+          },
+          {
+            "number": 8,
+            "name": "Run lab5 API contract tests against a real local Flask process",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:07:30Z",
+            "completed_at": "2026-12-19T07:07:30Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 14,
+            "name": "Post Restore pip download cache",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:07:30Z",
+            "completed_at": "2026-12-19T07:07:31Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 15,
+            "name": "Post Set up Python 3.12",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:07:31Z",
+            "completed_at": "2026-12-19T07:07:31Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 16,
+            "name": "Post Checkout tested revision",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:07:31Z",
+            "completed_at": "2026-12-19T07:07:31Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 17,
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:07:31Z",
+            "completed_at": "2026-12-19T07:07:31Z",
+            "duration_sec": 0.0
+          }
+        ],
+        "log_file": "raw/run-50458007200-job-155690850977-ci-gate.log"
+      }
+    ]
+  },
+  {
+    "id": 50458010573,
+    "run_number": 15,
+    "name": "lab9-ci",
+    "display_title": "perf(ci): compare serial pipeline with warm pip cache",
+    "event": "pull_request",
+    "head_branch": "perf/serial-cache",
+    "head_sha": "6725017523ea70dd2a3821252ef07691c0c454f2",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-19T07:07:18Z",
+    "run_started_at": "2026-12-19T07:07:18Z",
+    "updated_at": "2026-12-19T07:07:38Z",
+    "wall_sec": 20.0,
+    "html_url": "https://github.com/xp-w/se-lab9-ci-pipeline/actions/runs/50458010573",
+    "run_attempt": 1,
+    "path": ".github/workflows/test.yml",
+    "jobs": [
+      {
+        "id": 155690861924,
+        "name": "ci-gate",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-19T07:07:25Z",
+        "completed_at": "2026-12-19T07:07:38Z",
+        "duration_sec": 13.0,
+        "html_url": "https://github.com/xp-w/se-lab9-ci-pipeline/actions/runs/50458010573/job/155690861924",
+        "runner_name": "GitHub Actions 1000000022",
+        "steps": [
+          {
+            "number": 1,
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:07:26Z",
+            "completed_at": "2026-12-19T07:07:27Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 2,
+            "name": "Checkout tested revision",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:07:27Z",
+            "completed_at": "2026-12-19T07:07:27Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 3,
+            "name": "Set up Python 3.12",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:07:27Z",
+            "completed_at": "2026-12-19T07:07:27Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 4,
+            "name": "Restore pip download cache",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:07:27Z",
+            "completed_at": "2026-12-19T07:07:28Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 5,
+            "name": "Report pip cache result",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:07:28Z",
+            "completed_at": "2026-12-19T07:07:28Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 6,
+            "name": "Install all test dependencies (pip cache enabled)",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:07:28Z",
+            "completed_at": "2026-12-19T07:07:32Z",
+            "duration_sec": 4.0
+          },
+          {
+            "number": 7,
+            "name": "Run lab1, lab3 and lab4 unit tests",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:07:32Z",
+            "completed_at": "2026-12-19T07:07:34Z",
+            "duration_sec": 2.0
+          },
+          {
+            "number": 8,
+            "name": "Run lab5 API contract tests against a real local Flask process",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:07:34Z",
+            "completed_at": "2026-12-19T07:07:34Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 14,
+            "name": "Post Restore pip download cache",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:07:34Z",
+            "completed_at": "2026-12-19T07:07:35Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 15,
+            "name": "Post Set up Python 3.12",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:07:35Z",
+            "completed_at": "2026-12-19T07:07:36Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 16,
+            "name": "Post Checkout tested revision",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:07:36Z",
+            "completed_at": "2026-12-19T07:07:36Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 17,
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:07:36Z",
+            "completed_at": "2026-12-19T07:07:36Z",
+            "duration_sec": 0.0
+          }
+        ],
+        "log_file": "raw/run-50458010573-job-155690861924-ci-gate.log"
+      }
+    ]
+  },
+  {
+    "id": 50458067457,
+    "run_number": 16,
+    "name": "lab9-ci",
+    "display_title": "chore(ci): warm-cache rerun for serial pipeline",
+    "event": "push",
+    "head_branch": "perf/serial-cache",
+    "head_sha": "1624365337e90ff4b42da6540cfdf4718f6d6db0",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-19T07:07:55Z",
+    "run_started_at": "2026-12-19T07:07:55Z",
+    "updated_at": "2026-12-19T07:08:12Z",
+    "wall_sec": 17.0,
+    "html_url": "https://github.com/xp-w/se-lab9-ci-pipeline/actions/runs/50458067457",
+    "run_attempt": 1,
+    "path": ".github/workflows/test.yml",
+    "jobs": [
+      {
+        "id": 155691044798,
+        "name": "ci-gate",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-19T07:08:02Z",
+        "completed_at": "2026-12-19T07:08:11Z",
+        "duration_sec": 9.0,
+        "html_url": "https://github.com/xp-w/se-lab9-ci-pipeline/actions/runs/50458067457/job/155691044798",
+        "runner_name": "GitHub Actions 1000000023",
+        "steps": [
+          {
+            "number": 1,
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:08:02Z",
+            "completed_at": "2026-12-19T07:08:03Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 2,
+            "name": "Checkout tested revision",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:08:03Z",
+            "completed_at": "2026-12-19T07:08:04Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 3,
+            "name": "Set up Python 3.12",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:08:04Z",
+            "completed_at": "2026-12-19T07:08:04Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 4,
+            "name": "Restore pip download cache",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:08:04Z",
+            "completed_at": "2026-12-19T07:08:05Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 5,
+            "name": "Report pip cache result",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:08:05Z",
+            "completed_at": "2026-12-19T07:08:05Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 6,
+            "name": "Install all test dependencies (pip cache enabled)",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:08:05Z",
+            "completed_at": "2026-12-19T07:08:08Z",
+            "duration_sec": 3.0
+          },
+          {
+            "number": 7,
+            "name": "Run lab1, lab3 and lab4 unit tests",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:08:08Z",
+            "completed_at": "2026-12-19T07:08:09Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 8,
+            "name": "Run lab5 API contract tests against a real local Flask process",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:08:09Z",
+            "completed_at": "2026-12-19T07:08:09Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 14,
+            "name": "Post Restore pip download cache",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:08:09Z",
+            "completed_at": "2026-12-19T07:08:10Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 15,
+            "name": "Post Set up Python 3.12",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:08:10Z",
+            "completed_at": "2026-12-19T07:08:10Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 16,
+            "name": "Post Checkout tested revision",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:08:10Z",
+            "completed_at": "2026-12-19T07:08:10Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 17,
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:08:10Z",
+            "completed_at": "2026-12-19T07:08:10Z",
+            "duration_sec": 0.0
+          }
+        ],
+        "log_file": "raw/run-50458067457-job-155691044798-ci-gate.log"
+      }
+    ]
+  },
+  {
+    "id": 50458073041,
+    "run_number": 17,
+    "name": "lab9-ci",
+    "display_title": "perf(ci): compare serial pipeline with warm pip cache",
+    "event": "pull_request",
+    "head_branch": "perf/serial-cache",
+    "head_sha": "1624365337e90ff4b42da6540cfdf4718f6d6db0",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-19T07:07:59Z",
+    "run_started_at": "2026-12-19T07:07:59Z",
+    "updated_at": "2026-12-19T07:08:18Z",
+    "wall_sec": 19.0,
+    "html_url": "https://github.com/xp-w/se-lab9-ci-pipeline/actions/runs/50458073041",
+    "run_attempt": 1,
+    "path": ".github/workflows/test.yml",
+    "jobs": [
+      {
+        "id": 155691063362,
+        "name": "ci-gate",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-19T07:08:06Z",
+        "completed_at": "2026-12-19T07:08:17Z",
+        "duration_sec": 11.0,
+        "html_url": "https://github.com/xp-w/se-lab9-ci-pipeline/actions/runs/50458073041/job/155691063362",
+        "runner_name": "GitHub Actions 1000000024",
+        "steps": [
+          {
+            "number": 1,
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:08:07Z",
+            "completed_at": "2026-12-19T07:08:08Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 2,
+            "name": "Checkout tested revision",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:08:08Z",
+            "completed_at": "2026-12-19T07:08:08Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 3,
+            "name": "Set up Python 3.12",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:08:08Z",
+            "completed_at": "2026-12-19T07:08:08Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 4,
+            "name": "Restore pip download cache",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:08:08Z",
+            "completed_at": "2026-12-19T07:08:09Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 5,
+            "name": "Report pip cache result",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:08:09Z",
+            "completed_at": "2026-12-19T07:08:09Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 6,
+            "name": "Install all test dependencies (pip cache enabled)",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:08:09Z",
+            "completed_at": "2026-12-19T07:08:13Z",
+            "duration_sec": 4.0
+          },
+          {
+            "number": 7,
+            "name": "Run lab1, lab3 and lab4 unit tests",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:08:13Z",
+            "completed_at": "2026-12-19T07:08:14Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 8,
+            "name": "Run lab5 API contract tests against a real local Flask process",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:08:14Z",
+            "completed_at": "2026-12-19T07:08:15Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 14,
+            "name": "Post Restore pip download cache",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:08:15Z",
+            "completed_at": "2026-12-19T07:08:15Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 15,
+            "name": "Post Set up Python 3.12",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:08:15Z",
+            "completed_at": "2026-12-19T07:08:15Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 16,
+            "name": "Post Checkout tested revision",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:08:15Z",
+            "completed_at": "2026-12-19T07:08:15Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 17,
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:08:15Z",
+            "completed_at": "2026-12-19T07:08:15Z",
+            "duration_sec": 0.0
+          }
+        ],
+        "log_file": "raw/run-50458073041-job-155691063362-ci-gate.log"
+      }
+    ]
+  },
+  {
+    "id": 50458141464,
+    "run_number": 18,
+    "name": "lab9-ci",
+    "display_title": "perf(ci): adopt serial pipeline with warm pip cache (PR #4)",
+    "event": "push",
+    "head_branch": "main",
+    "head_sha": "832e70165e7f1dda7c493f13c5fe082a4fb082e3",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-19T07:08:44Z",
+    "run_started_at": "2026-12-19T07:08:44Z",
+    "updated_at": "2026-12-19T07:09:02Z",
+    "wall_sec": 18.0,
+    "html_url": "https://github.com/xp-w/se-lab9-ci-pipeline/actions/runs/50458141464",
+    "run_attempt": 1,
+    "path": ".github/workflows/test.yml",
+    "jobs": [
+      {
+        "id": 155691281488,
+        "name": "ci-gate",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-19T07:08:51Z",
+        "completed_at": "2026-12-19T07:09:02Z",
+        "duration_sec": 11.0,
+        "html_url": "https://github.com/xp-w/se-lab9-ci-pipeline/actions/runs/50458141464/job/155691281488",
+        "runner_name": "GitHub Actions 1000000025",
+        "steps": [
+          {
+            "number": 1,
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:08:52Z",
+            "completed_at": "2026-12-19T07:08:52Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 2,
+            "name": "Checkout tested revision",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:08:52Z",
+            "completed_at": "2026-12-19T07:08:53Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 3,
+            "name": "Set up Python 3.12",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:08:53Z",
+            "completed_at": "2026-12-19T07:08:53Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 4,
+            "name": "Restore pip download cache",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:08:53Z",
+            "completed_at": "2026-12-19T07:08:54Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 5,
+            "name": "Report pip cache result",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:08:54Z",
+            "completed_at": "2026-12-19T07:08:54Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 6,
+            "name": "Install all test dependencies (pip cache enabled)",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:08:54Z",
+            "completed_at": "2026-12-19T07:08:57Z",
+            "duration_sec": 3.0
+          },
+          {
+            "number": 7,
+            "name": "Run lab1, lab3 and lab4 unit tests",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:08:57Z",
+            "completed_at": "2026-12-19T07:08:58Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 8,
+            "name": "Run lab5 API contract tests against a real local Flask process",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:08:58Z",
+            "completed_at": "2026-12-19T07:08:59Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 14,
+            "name": "Post Restore pip download cache",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:08:59Z",
+            "completed_at": "2026-12-19T07:08:59Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 15,
+            "name": "Post Set up Python 3.12",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:08:59Z",
+            "completed_at": "2026-12-19T07:09:00Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 16,
+            "name": "Post Checkout tested revision",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:09:00Z",
+            "completed_at": "2026-12-19T07:09:00Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 17,
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:09:00Z",
+            "completed_at": "2026-12-19T07:09:00Z",
+            "duration_sec": 0.0
+          }
+        ],
+        "log_file": "raw/run-50458141464-job-155691281488-ci-gate.log"
+      }
+    ]
+  },
+  {
+    "id": 50458179005,
+    "run_number": 19,
+    "name": "lab9-ci",
+    "display_title": "perf(ci): adopt serial pipeline with warm pip cache (PR #4)",
+    "event": "push",
+    "head_branch": "demo/gate-red-then-green",
+    "head_sha": "832e70165e7f1dda7c493f13c5fe082a4fb082e3",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-19T07:09:09Z",
+    "run_started_at": "2026-12-19T07:09:09Z",
+    "updated_at": "2026-12-19T07:09:29Z",
+    "wall_sec": 20.0,
+    "html_url": "https://github.com/xp-w/se-lab9-ci-pipeline/actions/runs/50458179005",
+    "run_attempt": 1,
+    "path": ".github/workflows/test.yml",
+    "jobs": [
+      {
+        "id": 155691400415,
+        "name": "ci-gate",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-19T07:09:16Z",
+        "completed_at": "2026-12-19T07:09:29Z",
+        "duration_sec": 13.0,
+        "html_url": "https://github.com/xp-w/se-lab9-ci-pipeline/actions/runs/50458179005/job/155691400415",
+        "runner_name": "GitHub Actions 1000000026",
+        "steps": [
+          {
+            "number": 1,
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:09:17Z",
+            "completed_at": "2026-12-19T07:09:18Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 2,
+            "name": "Checkout tested revision",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:09:18Z",
+            "completed_at": "2026-12-19T07:09:19Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 3,
+            "name": "Set up Python 3.12",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:09:19Z",
+            "completed_at": "2026-12-19T07:09:19Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 4,
+            "name": "Restore pip download cache",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:09:19Z",
+            "completed_at": "2026-12-19T07:09:21Z",
+            "duration_sec": 2.0
+          },
+          {
+            "number": 5,
+            "name": "Report pip cache result",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:09:21Z",
+            "completed_at": "2026-12-19T07:09:21Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 6,
+            "name": "Install all test dependencies (pip cache enabled)",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:09:21Z",
+            "completed_at": "2026-12-19T07:09:24Z",
+            "duration_sec": 3.0
+          },
+          {
+            "number": 7,
+            "name": "Run lab1, lab3 and lab4 unit tests",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:09:24Z",
+            "completed_at": "2026-12-19T07:09:25Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 8,
+            "name": "Run lab5 API contract tests against a real local Flask process",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:09:25Z",
+            "completed_at": "2026-12-19T07:09:25Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 14,
+            "name": "Post Restore pip download cache",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:09:25Z",
+            "completed_at": "2026-12-19T07:09:26Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 15,
+            "name": "Post Set up Python 3.12",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:09:26Z",
+            "completed_at": "2026-12-19T07:09:26Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 16,
+            "name": "Post Checkout tested revision",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:09:26Z",
+            "completed_at": "2026-12-19T07:09:26Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 17,
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:09:26Z",
+            "completed_at": "2026-12-19T07:09:26Z",
+            "duration_sec": 0.0
+          }
+        ],
+        "log_file": "raw/run-50458179005-job-155691400415-ci-gate.log"
+      }
+    ]
+  },
+  {
+    "id": 50458186047,
+    "run_number": 20,
+    "name": "lab9-ci",
+    "display_title": "test(ci): add deliberately wrong assertion for final gate drill",
+    "event": "push",
+    "head_branch": "demo/gate-red-then-green",
+    "head_sha": "97f6899c79bf5c8a515bcc995753eae18463d770",
+    "status": "completed",
+    "conclusion": "failure",
+    "created_at": "2026-12-19T07:09:13Z",
+    "run_started_at": "2026-12-19T07:09:13Z",
+    "updated_at": "2026-12-19T07:09:32Z",
+    "wall_sec": 19.0,
+    "html_url": "https://github.com/xp-w/se-lab9-ci-pipeline/actions/runs/50458186047",
+    "run_attempt": 1,
+    "path": ".github/workflows/test.yml",
+    "jobs": [
+      {
+        "id": 155691423797,
+        "name": "ci-gate",
+        "status": "completed",
+        "conclusion": "failure",
+        "started_at": "2026-12-19T07:09:20Z",
+        "completed_at": "2026-12-19T07:09:32Z",
+        "duration_sec": 12.0,
+        "html_url": "https://github.com/xp-w/se-lab9-ci-pipeline/actions/runs/50458186047/job/155691423797",
+        "runner_name": "GitHub Actions 1000000027",
+        "steps": [
+          {
+            "number": 1,
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:09:21Z",
+            "completed_at": "2026-12-19T07:09:22Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 2,
+            "name": "Checkout tested revision",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:09:22Z",
+            "completed_at": "2026-12-19T07:09:23Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 3,
+            "name": "Set up Python 3.12",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:09:23Z",
+            "completed_at": "2026-12-19T07:09:23Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 4,
+            "name": "Restore pip download cache",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:09:23Z",
+            "completed_at": "2026-12-19T07:09:25Z",
+            "duration_sec": 2.0
+          },
+          {
+            "number": 5,
+            "name": "Report pip cache result",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:09:25Z",
+            "completed_at": "2026-12-19T07:09:25Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 6,
+            "name": "Install all test dependencies (pip cache enabled)",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:09:25Z",
+            "completed_at": "2026-12-19T07:09:29Z",
+            "duration_sec": 4.0
+          },
+          {
+            "number": 7,
+            "name": "Run lab1, lab3 and lab4 unit tests",
+            "status": "completed",
+            "conclusion": "failure",
+            "started_at": "2026-12-19T07:09:29Z",
+            "completed_at": "2026-12-19T07:09:29Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 8,
+            "name": "Run lab5 API contract tests against a real local Flask process",
+            "status": "completed",
+            "conclusion": "skipped",
+            "started_at": "2026-12-19T07:09:29Z",
+            "completed_at": "2026-12-19T07:09:29Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 14,
+            "name": "Post Restore pip download cache",
+            "status": "completed",
+            "conclusion": "skipped",
+            "started_at": "2026-12-19T07:09:29Z",
+            "completed_at": "2026-12-19T07:09:29Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 15,
+            "name": "Post Set up Python 3.12",
+            "status": "completed",
+            "conclusion": "skipped",
+            "started_at": "2026-12-19T07:09:29Z",
+            "completed_at": "2026-12-19T07:09:29Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 16,
+            "name": "Post Checkout tested revision",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:09:29Z",
+            "completed_at": "2026-12-19T07:09:29Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 17,
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:09:29Z",
+            "completed_at": "2026-12-19T07:09:29Z",
+            "duration_sec": 0.0
+          }
+        ],
+        "log_file": "raw/run-50458186047-job-155691423797-ci-gate.log"
+      }
+    ]
+  },
+  {
+    "id": 50458193245,
+    "run_number": 21,
+    "name": "lab9-ci",
+    "display_title": "[gate drill] intentionally wrong probe assertion — verify red block then remove",
+    "event": "pull_request",
+    "head_branch": "demo/gate-red-then-green",
+    "head_sha": "97f6899c79bf5c8a515bcc995753eae18463d770",
+    "status": "completed",
+    "conclusion": "failure",
+    "created_at": "2026-12-19T07:09:18Z",
+    "run_started_at": "2026-12-19T07:09:18Z",
+    "updated_at": "2026-12-19T07:09:35Z",
+    "wall_sec": 17.0,
+    "html_url": "https://github.com/xp-w/se-lab9-ci-pipeline/actions/runs/50458193245",
+    "run_attempt": 1,
+    "path": ".github/workflows/test.yml",
+    "jobs": [
+      {
+        "id": 155691445843,
+        "name": "ci-gate",
+        "status": "completed",
+        "conclusion": "failure",
+        "started_at": "2026-12-19T07:09:25Z",
+        "completed_at": "2026-12-19T07:09:34Z",
+        "duration_sec": 9.0,
+        "html_url": "https://github.com/xp-w/se-lab9-ci-pipeline/actions/runs/50458193245/job/155691445843",
+        "runner_name": "GitHub Actions 1000000028",
+        "steps": [
+          {
+            "number": 1,
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:09:26Z",
+            "completed_at": "2026-12-19T07:09:27Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 2,
+            "name": "Checkout tested revision",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:09:27Z",
+            "completed_at": "2026-12-19T07:09:27Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 3,
+            "name": "Set up Python 3.12",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:09:27Z",
+            "completed_at": "2026-12-19T07:09:28Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 4,
+            "name": "Restore pip download cache",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:09:28Z",
+            "completed_at": "2026-12-19T07:09:29Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 5,
+            "name": "Report pip cache result",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:09:29Z",
+            "completed_at": "2026-12-19T07:09:29Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 6,
+            "name": "Install all test dependencies (pip cache enabled)",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:09:29Z",
+            "completed_at": "2026-12-19T07:09:32Z",
+            "duration_sec": 3.0
+          },
+          {
+            "number": 7,
+            "name": "Run lab1, lab3 and lab4 unit tests",
+            "status": "completed",
+            "conclusion": "failure",
+            "started_at": "2026-12-19T07:09:32Z",
+            "completed_at": "2026-12-19T07:09:32Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 8,
+            "name": "Run lab5 API contract tests against a real local Flask process",
+            "status": "completed",
+            "conclusion": "skipped",
+            "started_at": "2026-12-19T07:09:32Z",
+            "completed_at": "2026-12-19T07:09:32Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 14,
+            "name": "Post Restore pip download cache",
+            "status": "completed",
+            "conclusion": "skipped",
+            "started_at": "2026-12-19T07:09:32Z",
+            "completed_at": "2026-12-19T07:09:32Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 15,
+            "name": "Post Set up Python 3.12",
+            "status": "completed",
+            "conclusion": "skipped",
+            "started_at": "2026-12-19T07:09:32Z",
+            "completed_at": "2026-12-19T07:09:32Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 16,
+            "name": "Post Checkout tested revision",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:09:32Z",
+            "completed_at": "2026-12-19T07:09:33Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 17,
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:09:33Z",
+            "completed_at": "2026-12-19T07:09:33Z",
+            "duration_sec": 0.0
+          }
+        ],
+        "log_file": "raw/run-50458193245-job-155691445843-ci-gate.log"
+      }
+    ]
+  },
+  {
+    "id": 50458270211,
+    "run_number": 22,
+    "name": "lab9-ci",
+    "display_title": "test(ci): remove faulty probe assertion; gate should turn green",
+    "event": "push",
+    "head_branch": "demo/gate-red-then-green",
+    "head_sha": "fc075a23349fef3ba774e93ec4bda70f14bc3e7e",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-19T07:10:08Z",
+    "run_started_at": "2026-12-19T07:10:08Z",
+    "updated_at": "2026-12-19T07:10:29Z",
+    "wall_sec": 21.0,
+    "html_url": "https://github.com/xp-w/se-lab9-ci-pipeline/actions/runs/50458270211",
+    "run_attempt": 1,
+    "path": ".github/workflows/test.yml",
+    "jobs": [
+      {
+        "id": 155691688026,
+        "name": "ci-gate",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-19T07:10:16Z",
+        "completed_at": "2026-12-19T07:10:29Z",
+        "duration_sec": 13.0,
+        "html_url": "https://github.com/xp-w/se-lab9-ci-pipeline/actions/runs/50458270211/job/155691688026",
+        "runner_name": "GitHub Actions 1000000029",
+        "steps": [
+          {
+            "number": 1,
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:10:16Z",
+            "completed_at": "2026-12-19T07:10:17Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 2,
+            "name": "Checkout tested revision",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:10:17Z",
+            "completed_at": "2026-12-19T07:10:18Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 3,
+            "name": "Set up Python 3.12",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:10:18Z",
+            "completed_at": "2026-12-19T07:10:18Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 4,
+            "name": "Restore pip download cache",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:10:18Z",
+            "completed_at": "2026-12-19T07:10:20Z",
+            "duration_sec": 2.0
+          },
+          {
+            "number": 5,
+            "name": "Report pip cache result",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:10:20Z",
+            "completed_at": "2026-12-19T07:10:20Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 6,
+            "name": "Install all test dependencies (pip cache enabled)",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:10:20Z",
+            "completed_at": "2026-12-19T07:10:23Z",
+            "duration_sec": 3.0
+          },
+          {
+            "number": 7,
+            "name": "Run lab1, lab3 and lab4 unit tests",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:10:23Z",
+            "completed_at": "2026-12-19T07:10:24Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 8,
+            "name": "Run lab5 API contract tests against a real local Flask process",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:10:24Z",
+            "completed_at": "2026-12-19T07:10:25Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 14,
+            "name": "Post Restore pip download cache",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:10:25Z",
+            "completed_at": "2026-12-19T07:10:25Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 15,
+            "name": "Post Set up Python 3.12",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:10:25Z",
+            "completed_at": "2026-12-19T07:10:25Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 16,
+            "name": "Post Checkout tested revision",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:10:25Z",
+            "completed_at": "2026-12-19T07:10:26Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 17,
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:10:26Z",
+            "completed_at": "2026-12-19T07:10:26Z",
+            "duration_sec": 0.0
+          }
+        ],
+        "log_file": "raw/run-50458270211-job-155691688026-ci-gate.log"
+      }
+    ]
+  },
+  {
+    "id": 50458273806,
+    "run_number": 23,
+    "name": "lab9-ci",
+    "display_title": "[gate drill] intentionally wrong probe assertion — verify red block then remove",
+    "event": "pull_request",
+    "head_branch": "demo/gate-red-then-green",
+    "head_sha": "fc075a23349fef3ba774e93ec4bda70f14bc3e7e",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-19T07:10:10Z",
+    "run_started_at": "2026-12-19T07:10:10Z",
+    "updated_at": "2026-12-19T07:10:30Z",
+    "wall_sec": 20.0,
+    "html_url": "https://github.com/xp-w/se-lab9-ci-pipeline/actions/runs/50458273806",
+    "run_attempt": 1,
+    "path": ".github/workflows/test.yml",
+    "jobs": [
+      {
+        "id": 155691699589,
+        "name": "ci-gate",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-19T07:10:17Z",
+        "completed_at": "2026-12-19T07:10:29Z",
+        "duration_sec": 12.0,
+        "html_url": "https://github.com/xp-w/se-lab9-ci-pipeline/actions/runs/50458273806/job/155691699589",
+        "runner_name": "GitHub Actions 1000000030",
+        "steps": [
+          {
+            "number": 1,
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:10:18Z",
+            "completed_at": "2026-12-19T07:10:19Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 2,
+            "name": "Checkout tested revision",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:10:19Z",
+            "completed_at": "2026-12-19T07:10:19Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 3,
+            "name": "Set up Python 3.12",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:10:19Z",
+            "completed_at": "2026-12-19T07:10:19Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 4,
+            "name": "Restore pip download cache",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:10:19Z",
+            "completed_at": "2026-12-19T07:10:20Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 5,
+            "name": "Report pip cache result",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:10:20Z",
+            "completed_at": "2026-12-19T07:10:20Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 6,
+            "name": "Install all test dependencies (pip cache enabled)",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:10:20Z",
+            "completed_at": "2026-12-19T07:10:25Z",
+            "duration_sec": 5.0
+          },
+          {
+            "number": 7,
+            "name": "Run lab1, lab3 and lab4 unit tests",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:10:25Z",
+            "completed_at": "2026-12-19T07:10:26Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 8,
+            "name": "Run lab5 API contract tests against a real local Flask process",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:10:26Z",
+            "completed_at": "2026-12-19T07:10:27Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 14,
+            "name": "Post Restore pip download cache",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:10:27Z",
+            "completed_at": "2026-12-19T07:10:27Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 15,
+            "name": "Post Set up Python 3.12",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:10:27Z",
+            "completed_at": "2026-12-19T07:10:27Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 16,
+            "name": "Post Checkout tested revision",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:10:27Z",
+            "completed_at": "2026-12-19T07:10:27Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 17,
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:10:27Z",
+            "completed_at": "2026-12-19T07:10:28Z",
+            "duration_sec": 1.0
+          }
+        ],
+        "log_file": "raw/run-50458273806-job-155691699589-ci-gate.log"
+      }
+    ]
+  },
+  {
+    "id": 50458336839,
+    "run_number": 24,
+    "name": "lab9-ci",
+    "display_title": "test(ci): merge red-then-green gate drill (PR #5)",
+    "event": "push",
+    "head_branch": "main",
+    "head_sha": "8377733cb56c071ec8bef8fa12407fee25e4f754",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-19T07:10:48Z",
+    "run_started_at": "2026-12-19T07:10:48Z",
+    "updated_at": "2026-12-19T07:11:04Z",
+    "wall_sec": 16.0,
+    "html_url": "https://github.com/xp-w/se-lab9-ci-pipeline/actions/runs/50458336839",
+    "run_attempt": 1,
+    "path": ".github/workflows/test.yml",
+    "jobs": [
+      {
+        "id": 155691888686,
+        "name": "ci-gate",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-19T07:10:53Z",
+        "completed_at": "2026-12-19T07:11:04Z",
+        "duration_sec": 11.0,
+        "html_url": "https://github.com/xp-w/se-lab9-ci-pipeline/actions/runs/50458336839/job/155691888686",
+        "runner_name": "GitHub Actions 1000000031",
+        "steps": [
+          {
+            "number": 1,
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:10:54Z",
+            "completed_at": "2026-12-19T07:10:55Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 2,
+            "name": "Checkout tested revision",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:10:55Z",
+            "completed_at": "2026-12-19T07:10:55Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 3,
+            "name": "Set up Python 3.12",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:10:55Z",
+            "completed_at": "2026-12-19T07:10:55Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 4,
+            "name": "Restore pip download cache",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:10:55Z",
+            "completed_at": "2026-12-19T07:10:56Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 5,
+            "name": "Report pip cache result",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:10:56Z",
+            "completed_at": "2026-12-19T07:10:56Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 6,
+            "name": "Install all test dependencies (pip cache enabled)",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:10:56Z",
+            "completed_at": "2026-12-19T07:11:00Z",
+            "duration_sec": 4.0
+          },
+          {
+            "number": 7,
+            "name": "Run lab1, lab3 and lab4 unit tests",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:11:00Z",
+            "completed_at": "2026-12-19T07:11:01Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 8,
+            "name": "Run lab5 API contract tests against a real local Flask process",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:11:01Z",
+            "completed_at": "2026-12-19T07:11:02Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 14,
+            "name": "Post Restore pip download cache",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:11:02Z",
+            "completed_at": "2026-12-19T07:11:02Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 15,
+            "name": "Post Set up Python 3.12",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:11:02Z",
+            "completed_at": "2026-12-19T07:11:02Z",
+            "duration_sec": 0.0
+          },
+          {
+            "number": 16,
+            "name": "Post Checkout tested revision",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:11:02Z",
+            "completed_at": "2026-12-19T07:11:03Z",
+            "duration_sec": 1.0
+          },
+          {
+            "number": 17,
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success",
+            "started_at": "2026-12-19T07:11:03Z",
+            "completed_at": "2026-12-19T07:11:03Z",
+            "duration_sec": 0.0
+          }
+        ],
+        "log_file": "raw/run-50458336839-job-155691888686-ci-gate.log"
+      }
+    ]
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "http_status": 405,
+    "response": {
+      "message": "Required status check \"ci-gate\" is failing.",
+      "documentation_url": "https://docs.github.com/articles/about-protected-branches",
+      "status": "405"
+    },
+    "description": "PR1 real defect, before fix"
+  },
+  {
+    "http_status": 200,
+    "response": {
+      "sha": "a4724ec8f6cb272326b21f20e9594fa97429f7f0",
+      "merged": true,
+      "message": "Pull Request successfully merged"
+    },
+    "description": "PR1 real defect, after fix"
+  },
+  {
+    "http_status": 405,
+    "response": {
+      "message": "Required status check \"ci-gate\" is failing.",
+      "documentation_url": "https://docs.github.com/articles/about-protected-branches",
+      "status": "405"
+    },
+    "description": "PR5 gate drill, before fix"
+  },
+  {
+    "http_status": 200,
+    "response": {
+      "sha": "8377733cb56c071ec8bef8fa12407fee25e4f754",
+      "merged": true,
+      "message": "Pull Request successfully merged"
+    },
+    "description": "PR5 gate drill, after fix"
+  }
+]

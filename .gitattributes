@@ -2,3 +2,5 @@
 *.sh text eol=lf
 *.png binary
 *.zip binary
+# API-downloaded evidence logs are archival bytes: never normalize their EOLs.
+evidence/raw/*.log -text

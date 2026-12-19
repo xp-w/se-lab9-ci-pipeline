@@ -1,0 +1,57 @@
+[
+  {
+    "number": 1,
+    "title": "fix(lab5): honor the ROUND_HALF_UP amount contract",
+    "state": "closed",
+    "merged_at": "2026-12-19T07:03:13Z",
+    "merge_commit_sha": "a4724ec8f6cb272326b21f20e9594fa97429f7f0",
+    "html_url": "https://github.com/xp-w/se-lab9-ci-pipeline/pull/1",
+    "head_sha": "7fd1c0ef43b6c50900eccfe398498c2daf0fa1ad",
+    "base": "main",
+    "merged": true
+  },
+  {
+    "number": 2,
+    "title": "perf(ci): run unit and API jobs in parallel (uncached measurement)",
+    "state": "closed",
+    "merged_at": "2026-12-19T07:05:02Z",
+    "merge_commit_sha": "0b0d1d97bffbf837a8699731a44aff7c63f05364",
+    "html_url": "https://github.com/xp-w/se-lab9-ci-pipeline/pull/2",
+    "head_sha": "cabe01d0d72d8459cd73d9315a7433a974f51da7",
+    "base": "main",
+    "merged": true
+  },
+  {
+    "number": 3,
+    "title": "perf(ci): add explicit pip dependency caches (cold then warm)",
+    "state": "closed",
+    "merged_at": "2026-12-19T07:06:59Z",
+    "merge_commit_sha": "94208a46c5efc902e702e7ea7d039995c59b1cc8",
+    "html_url": "https://github.com/xp-w/se-lab9-ci-pipeline/pull/3",
+    "head_sha": "2a4e95b1a6675e750eaf46704f19917e212c958d",
+    "base": "main",
+    "merged": true
+  },
+  {
+    "number": 4,
+    "title": "perf(ci): compare serial pipeline with warm pip cache",
+    "state": "closed",
+    "merged_at": "2026-12-19T07:08:42Z",
+    "merge_commit_sha": "832e70165e7f1dda7c493f13c5fe082a4fb082e3",
+    "html_url": "https://github.com/xp-w/se-lab9-ci-pipeline/pull/4",
+    "head_sha": "1624365337e90ff4b42da6540cfdf4718f6d6db0",
+    "base": "main",
+    "merged": true
+  },
+  {
+    "number": 5,
+    "title": "[gate drill] intentionally wrong probe assertion — verify red block then remove",
+    "state": "closed",
+    "merged_at": "2026-12-19T07:10:45Z",
+    "merge_commit_sha": "8377733cb56c071ec8bef8fa12407fee25e4f754",
+    "html_url": "https://github.com/xp-w/se-lab9-ci-pipeline/pull/5",
+    "head_sha": "fc075a23349fef3ba774e93ec4bda70f14bc3e7e",
+    "base": "main",
+    "merged": true
+  }
+]

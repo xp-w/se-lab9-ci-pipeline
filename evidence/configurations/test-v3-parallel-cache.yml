@@ -1,0 +1,75 @@
+name: lab9-ci
+
+# Required checks for every branch push and every pull request targeting main.
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  unit-tests:
+    name: unit-tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout tested revision
+        uses: actions/checkout@v7
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      # Pip's download cache only; key = OS + CPU architecture + pinned Python
+      # minor + SHA-256 of this shard's exact top-level requirements file.
+      - name: Restore pip cache for unit-test dependencies
+        id: pip-cache
+        uses: actions/cache@v6
+        with:
+          path: ~/.cache/pip
+          key: ${{ runner.os }}-${{ runner.arch }}-pip-py3.12-unit-${{ hashFiles('requirements-unit.txt') }}
+          restore-keys: ${{ runner.os }}-${{ runner.arch }}-pip-py3.12-unit-
+
+      - name: Report unit pip cache result
+        run: echo "unit pip cache-hit=${{ steps.pip-cache.outputs.cache-hit }}"
+
+      - name: Install unit-test dependencies (parallel + pip cache)
+        run: |
+          python -m pip install --disable-pip-version-check -r requirements-unit.txt
+
+      - name: Run lab1, lab3 and lab4 unit tests
+        run: bash scripts/run_unit_tests.sh
+
+  api-contract:
+    name: api-contract
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout tested revision
+        uses: actions/checkout@v7
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      # Separate key namespace: this shard installs a different dependency set.
+      - name: Restore pip cache for API-test dependencies
+        id: pip-cache
+        uses: actions/cache@v6
+        with:
+          path: ~/.cache/pip
+          key: ${{ runner.os }}-${{ runner.arch }}-pip-py3.12-api-${{ hashFiles('requirements-api.txt') }}
+          restore-keys: ${{ runner.os }}-${{ runner.arch }}-pip-py3.12-api-
+
+      - name: Report API pip cache result
+        run: echo "api pip cache-hit=${{ steps.pip-cache.outputs.cache-hit }}"
+
+      - name: Install API-test dependencies (parallel + pip cache)
+        run: |
+          python -m pip install --disable-pip-version-check -r requirements-api.txt
+
+      - name: Run lab5 API contract tests against a real local Flask process
+        run: bash scripts/run_lab5_api_tests.sh
